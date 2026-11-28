@@ -1,0 +1,92 @@
+{
+  "topic_id": "mechanics",
+  "title": "The Tire Pressure Number Most Drivers Get Wrong",
+  "description": "The number on your tire's sidewall is the maximum pressure, not the one you should run. The right number is on a sticker inside the driver's door jamb.\n\n#mechanic #cartips #diy #shorts",
+  "tags": [
+    "tire pressure myth",
+    "correct tire pressure",
+    "door jamb tire sticker",
+    "sidewall max psi",
+    "car maintenance tips",
+    "overinflated tires",
+    "mechanic myths",
+    "diy car care"
+  ],
+  "title_es": "El número de tu llanta que casi todos leen mal",
+  "description_es": "El número en el costado de la llanta es la presión máxima, no la que debes usar. La correcta está en una etiqueta dentro del marco de la puerta del conductor.\n\n#mecanica #consejosdeautos #shorts",
+  "tags_es": [
+    "presion de llantas",
+    "mito de llantas",
+    "presion correcta llantas",
+    "etiqueta puerta del conductor",
+    "llantas sobreinfladas",
+    "mantenimiento de autos",
+    "mitos de mecanicos",
+    "consejos para tu carro"
+  ],
+  "segments": [
+    {
+      "narration": "The number printed on your tire is not the pressure you should run.",
+      "narration_es": "Ese número que viene impreso en tu llanta no es la presión que debes usar.",
+      "visual_queries": [
+        "tire sidewall closeup",
+        "car tire detail",
+        "car wheel tire"
+      ]
+    },
+    {
+      "narration": "Mechanics hear this myth constantly. That sidewall number is the most the tire can safely hold, not the target.",
+      "narration_es": "Los mecánicos escuchan este mito todo el tiempo. Ese número es lo máximo que aguanta la llanta, no la meta.",
+      "visual_queries": [
+        "mechanic inspecting tire",
+        "tire shop mechanic",
+        "auto repair shop"
+      ]
+    },
+    {
+      "narration": "Your real number is on a sticker inside the driver's door jamb, set by the automaker for your car.",
+      "narration_es": "Tu número real está en una etiqueta dentro del marco de la puerta del conductor, y lo eligió el fabricante para tu carro.",
+      "visual_queries": [
+        "car door jamb sticker",
+        "open car door",
+        "car door closeup"
+      ]
+    },
+    {
+      "narration": "A sidewall might say fifty-one, while the door says thirty-five.",
+      "narration_es": "La llanta puede decir cincuenta y una libras, y la puerta, treinta y cinco.",
+      "visual_queries": [
+        "tire pressure gauge reading",
+        "tire pressure gauge",
+        "checking tire pressure"
+      ]
+    },
+    {
+      "narration": "Overinflate, and the tread bulges in the middle. Less rubber touches the road, so you grip worse in the rain and the center wears out early.",
+      "narration_es": "Si la inflas de más, la llanta se abomba en el centro. Toca menos el pavimento, agarra peor en la lluvia y se gasta antes por en medio.",
+      "visual_queries": [
+        "car driving wet road",
+        "tire tread rain",
+        "car on road"
+      ]
+    },
+    {
+      "narration": "Check it cold, before driving, because heat pushes the reading up.",
+      "narration_es": "Revísala en frío, antes de manejar, porque el calor hace que la lectura suba.",
+      "visual_queries": [
+        "inflating car tire",
+        "air pump tire",
+        "car tire maintenance"
+      ]
+    },
+    {
+      "narration": "So don't read the tire. Read the door.",
+      "narration_es": "Así que no le hagas caso a la llanta. Hazle caso a la puerta.",
+      "visual_queries": [
+        "driver opening car door",
+        "car door opening",
+        "parked car"
+      ]
+    }
+  ]
+}

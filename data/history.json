@@ -625,6 +625,31 @@
           "publish_at": "2026-11-28T01:00:00+00:00"
         }
       }
+    },
+    {
+      "date": "2026-11-28T22:10:52+00:00",
+      "topic": "mechanics",
+      "title": "The Tire Pressure Number Most Drivers Get Wrong",
+      "idea": null,
+      "run": "36",
+      "redo_of": null,
+      "upload_mode": "scheduled",
+      "versions": {
+        "en": {
+          "title": "The Tire Pressure Number Most Drivers Get Wrong",
+          "file": "output/20261128-2210-the-tire-pressure-number-most-drivers-get-wrong/short-en.mp4",
+          "youtube_id": "9OXpl6UWKeM",
+          "url": "https://youtube.com/shorts/9OXpl6UWKeM",
+          "publish_at": "2026-11-29T23:00:00+00:00"
+        },
+        "es": {
+          "title": "El número de tu llanta que casi todos leen mal",
+          "file": "output/20261128-2210-the-tire-pressure-number-most-drivers-get-wrong/short-es.mp4",
+          "youtube_id": "koy5RNx1D2g",
+          "url": "https://youtube.com/shorts/koy5RNx1D2g",
+          "publish_at": "2026-11-29T01:00:00+00:00"
+        }
+      }
     }
   ]
 }
