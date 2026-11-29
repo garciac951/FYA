@@ -650,6 +650,31 @@
           "publish_at": "2026-11-29T01:00:00+00:00"
         }
       }
+    },
+    {
+      "date": "2026-11-29T22:12:20+00:00",
+      "topic": "basketball",
+      "title": "The One-Minute Drill That Fixes Missed Layups",
+      "idea": null,
+      "run": "37",
+      "redo_of": null,
+      "upload_mode": "scheduled",
+      "versions": {
+        "en": {
+          "title": "The One-Minute Drill That Fixes Missed Layups",
+          "file": "output/20261129-2212-the-one-minute-drill-that-fixes-missed-layups/short-en.mp4",
+          "youtube_id": "QooA6g6rrso",
+          "url": "https://youtube.com/shorts/QooA6g6rrso",
+          "publish_at": "2026-11-30T23:00:00+00:00"
+        },
+        "es": {
+          "title": "El ejercicio de un minuto para no fallar bandejas",
+          "file": "output/20261129-2212-the-one-minute-drill-that-fixes-missed-layups/short-es.mp4",
+          "youtube_id": "tw1fYyQucEw",
+          "url": "https://youtube.com/shorts/tw1fYyQucEw",
+          "publish_at": "2026-11-30T01:00:00+00:00"
+        }
+      }
     }
   ]
 }

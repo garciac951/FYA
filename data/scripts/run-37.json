@@ -1,0 +1,91 @@
+{
+  "topic_id": "basketball",
+  "title": "The One-Minute Drill That Fixes Missed Layups",
+  "description": "The Mikan drill trains both hands, soft touch and quick footwork right under the rim, with no dribbling at all. Time yourself for one minute and try to beat your score every day.\n\n#basketball #hoops #shorts",
+  "tags": [
+    "mikan drill",
+    "layup drill",
+    "basketball drills",
+    "weak hand layups",
+    "basketball training",
+    "finishing at the rim",
+    "basketball tips",
+    "how to make layups"
+  ],
+  "title_es": "El ejercicio de un minuto para no fallar bandejas",
+  "description_es": "El ejercicio Mikan entrena las dos manos, el toque suave y los pies justo debajo del aro, sin botar el balón. Tómate un minuto y supera tu marca cada día.\n\n#baloncesto #basquetbol #shorts",
+  "tags_es": [
+    "ejercicio mikan",
+    "ejercicios de baloncesto",
+    "bandejas baloncesto",
+    "entrenamiento basquetbol",
+    "mano débil baloncesto",
+    "consejos de basquetbol",
+    "cómo encestar bandejas"
+  ],
+  "segments": [
+    {
+      "narration": "Most players miss easy layups because they only ever practice them with one hand.",
+      "narration_es": "Si fallas bandejas fáciles, seguro es porque siempre las practicas con la misma mano.",
+      "visual_queries": [
+        "missed layup basketball",
+        "layup basketball hoop",
+        "basketball game"
+      ]
+    },
+    {
+      "narration": "Fix it with the Mikan drill, named after an early NBA big man. Start by standing right under the rim.",
+      "narration_es": "La solución es el ejercicio Mikan, que lleva el nombre de un pívot de los primeros años de la NBA. Empieza parado justo debajo del aro.",
+      "visual_queries": [
+        "player under basketball rim",
+        "basketball rim close",
+        "basketball court"
+      ]
+    },
+    {
+      "narration": "Shoot a right-handed layup off the backboard, then catch the ball before it touches the floor.",
+      "narration_es": "Tira una bandeja con la derecha contra el tablero y atrapa el balón antes de que toque el piso.",
+      "visual_queries": [
+        "layup off backboard",
+        "basketball backboard shot",
+        "basketball hoop"
+      ]
+    },
+    {
+      "narration": "Step across to the left side and shoot a left-handed layup. You never dribble, not even once.",
+      "narration_es": "Cruza al lado izquierdo y tira con la izquierda. Aquí no botas el balón, ni una sola vez.",
+      "visual_queries": [
+        "left hand layup",
+        "basketball player footwork",
+        "basketball practice"
+      ]
+    },
+    {
+      "narration": "Keep going back and forth, holding the ball high, and never bring it down to your waist.",
+      "narration_es": "Sigue así de un lado al otro, con el balón arriba, sin bajarlo nunca a la cintura.",
+      "visual_queries": [
+        "basketball layup drill",
+        "basketball training",
+        "basketball court"
+      ]
+    },
+    {
+      "narration": "Set a timer for one minute and count your makes. Write the number down and try to beat it tomorrow.",
+      "narration_es": "Ponte un cronómetro de un minuto y cuenta tus canastas. Anota el número y trata de superarlo mañana.",
+      "visual_queries": [
+        "stopwatch timer sports",
+        "stopwatch closeup",
+        "basketball practice"
+      ]
+    },
+    {
+      "narration": "In a couple of weeks, your weak hand stops feeling weak, and those easy layups finally look easy.",
+      "narration_es": "En un par de semanas, tu mano débil deja de ser débil, y esas bandejas fáciles por fin se ven fáciles.",
+      "visual_queries": [
+        "basketball going through net",
+        "basketball net swish",
+        "basketball hoop"
+      ]
+    }
+  ]
+}
