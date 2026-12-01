@@ -675,6 +675,31 @@
           "publish_at": "2026-11-30T01:00:00+00:00"
         }
       }
+    },
+    {
+      "date": "2026-12-01T05:54:47+00:00",
+      "topic": "raising-a-boy",
+      "title": "Why \"Calm Down\" Backfires on Your Son",
+      "idea": null,
+      "run": "38",
+      "redo_of": null,
+      "upload_mode": "scheduled",
+      "versions": {
+        "en": {
+          "title": "Why \"Calm Down\" Backfires on Your Son",
+          "file": "output/20261201-0554-why-calm-down-backfires-on-your-son/short-en.mp4",
+          "youtube_id": "1HtN5XkbA8w",
+          "url": "https://youtube.com/shorts/1HtN5XkbA8w",
+          "publish_at": "2026-12-01T23:00:00+00:00"
+        },
+        "es": {
+          "title": "Por qué \"cálmate\" no funciona con tu hijo",
+          "file": "output/20261201-0554-why-calm-down-backfires-on-your-son/short-es.mp4",
+          "youtube_id": "F-iJpKW2z2Q",
+          "url": "https://youtube.com/shorts/F-iJpKW2z2Q",
+          "publish_at": "2026-12-02T01:00:00+00:00"
+        }
+      }
     }
   ]
 }
