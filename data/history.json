@@ -700,6 +700,31 @@
           "publish_at": "2026-12-02T01:00:00+00:00"
         }
       }
+    },
+    {
+      "date": "2026-12-02T13:10:34+00:00",
+      "topic": "fly-fishing",
+      "title": "That Ugly River Foam Is Pointing at the Fish",
+      "idea": null,
+      "run": "39",
+      "redo_of": null,
+      "upload_mode": "scheduled",
+      "versions": {
+        "en": {
+          "title": "That Ugly River Foam Is Pointing at the Fish",
+          "file": "output/20261202-1310-that-ugly-river-foam-is-pointing-at-the-fish/short-en.mp4",
+          "youtube_id": "ISTksU5oVOE",
+          "url": "https://youtube.com/shorts/ISTksU5oVOE",
+          "publish_at": "2026-12-02T23:00:00+00:00"
+        },
+        "es": {
+          "title": "Esa espuma en el río te dice dónde están las truchas",
+          "file": "output/20261202-1310-that-ugly-river-foam-is-pointing-at-the-fish/short-es.mp4",
+          "youtube_id": "8gKpQSPCWLY",
+          "url": "https://youtube.com/shorts/8gKpQSPCWLY",
+          "publish_at": "2026-12-03T01:00:00+00:00"
+        }
+      }
     }
   ]
 }

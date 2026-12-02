@@ -1,0 +1,92 @@
+{
+  "topic_id": "fly-fishing",
+  "title": "That Ugly River Foam Is Pointing at the Fish",
+  "description": "Foam drifts where the main current goes, and so do the insects trout eat. Learn to read foam lines and you'll know exactly where to put your fly.\n\n#flyfishing #outdoors #shorts",
+  "tags": [
+    "fly fishing",
+    "reading the water",
+    "foam lines",
+    "trout fishing tips",
+    "where trout hold",
+    "dry fly fishing",
+    "river fishing",
+    "fly fishing for beginners"
+  ],
+  "title_es": "Esa espuma en el río te dice dónde están las truchas",
+  "description_es": "La espuma va por donde corre la corriente principal, igual que los insectos que comen las truchas. Aprende a leerla y sabrás exactamente dónde poner tu mosca.\n\n#pescaconmosca #pesca #shorts",
+  "tags_es": [
+    "pesca con mosca",
+    "leer el agua",
+    "espuma en el río",
+    "truchas",
+    "consejos de pesca",
+    "pesca en río",
+    "mosca seca",
+    "pesca para principiantes"
+  ],
+  "segments": [
+    {
+      "narration": "That ugly streak of foam floating down the river is pointing straight at the fish.",
+      "narration_es": "Esa franja de espuma fea que baja por el río te está señalando justo dónde están los peces.",
+      "visual_queries": [
+        "foam on river",
+        "river current bubbles",
+        "flowing river"
+      ]
+    },
+    {
+      "narration": "Foam is light, so it drifts wherever the main current goes. So do the insects that fall into the water.",
+      "narration_es": "La espuma es ligera, así que viaja por donde va la corriente principal. Y lo mismo pasa con los insectos que caen al agua.",
+      "visual_queries": [
+        "insect floating water",
+        "mayfly on water",
+        "river surface closeup"
+      ]
+    },
+    {
+      "narration": "That makes a foam line a conveyor belt of food, collected and delivered by the river.",
+      "narration_es": "Eso convierte la línea de espuma en una banda transportadora de comida, que el mismo río junta y reparte.",
+      "visual_queries": [
+        "river current seam",
+        "fast river water",
+        "mountain stream"
+      ]
+    },
+    {
+      "narration": "Trout know it. They hold just below or beside the foam, where the water is a little slower, and rise to sip whatever drifts over.",
+      "narration_es": "Las truchas lo saben. Se quedan justo debajo o a un lado de la espuma, donde el agua va más lenta, y suben a comerse lo que pasa por encima.",
+      "visual_queries": [
+        "trout rising surface",
+        "trout underwater river",
+        "trout stream"
+      ]
+    },
+    {
+      "narration": "Old anglers sum it up in three words: foam is home.",
+      "narration_es": "Los pescadores de antes lo dicen bien fácil: donde hay espuma, hay truchas.",
+      "visual_queries": [
+        "fly fisherman watching river",
+        "angler standing river",
+        "fly fishing river"
+      ]
+    },
+    {
+      "narration": "So before you cast, stop and find the bubbles. Then drift your fly right down that line, at the same speed as the foam.",
+      "narration_es": "Así que antes de lanzar, párate y busca las burbujas. Luego deja que tu mosca baje justo por esa línea, a la misma velocidad que la espuma.",
+      "visual_queries": [
+        "fly fishing cast river",
+        "dry fly drifting",
+        "fly fishing"
+      ]
+    },
+    {
+      "narration": "The river is drawing you a map. All you have to do is follow the foam.",
+      "narration_es": "El río te está dibujando un mapa. Lo único que tienes que hacer es seguir la espuma.",
+      "visual_queries": [
+        "trout caught net",
+        "river aerial view",
+        "river landscape"
+      ]
+    }
+  ]
+}
