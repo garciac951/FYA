@@ -725,6 +725,31 @@
           "publish_at": "2026-12-03T01:00:00+00:00"
         }
       }
+    },
+    {
+      "date": "2026-12-03T17:23:40+00:00",
+      "topic": "beer",
+      "title": "Why Oktoberfest Beer Is Named After March",
+      "idea": null,
+      "run": "40",
+      "redo_of": null,
+      "upload_mode": "scheduled",
+      "versions": {
+        "en": {
+          "title": "Why Oktoberfest Beer Is Named After March",
+          "file": "output/20261203-1723-why-oktoberfest-beer-is-named-after-march/short-en.mp4",
+          "youtube_id": "ZlQmMCy9_A0",
+          "url": "https://youtube.com/shorts/ZlQmMCy9_A0",
+          "publish_at": "2026-12-03T23:00:00+00:00"
+        },
+        "es": {
+          "title": "Por qué la cerveza de Oktoberfest se llama marzo",
+          "file": "output/20261203-1723-why-oktoberfest-beer-is-named-after-march/short-es.mp4",
+          "youtube_id": "TDY2iczMbj4",
+          "url": "https://youtube.com/shorts/TDY2iczMbj4",
+          "publish_at": "2026-12-04T01:00:00+00:00"
+        }
+      }
     }
   ]
 }

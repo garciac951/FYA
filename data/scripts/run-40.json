@@ -1,0 +1,92 @@
+{
+  "topic_id": "beer",
+  "title": "Why Oktoberfest Beer Is Named After March",
+  "description": "Märzen, the classic Oktoberfest lager, gets its name from a 1553 Bavarian rule that banned brewing in summer. Brewers made it in March, cellared it, and served what was left in the fall.\n\n#beer #craftbeer #shorts",
+  "tags": [
+    "marzen beer history",
+    "oktoberfest beer",
+    "why is it called marzen",
+    "bavarian beer history",
+    "lager history",
+    "beer history",
+    "german beer styles",
+    "oktoberfest history"
+  ],
+  "title_es": "Por qué la cerveza de Oktoberfest se llama marzo",
+  "description_es": "La Märzen, la lager clásica del Oktoberfest, nació de una ley bávara de 1553 que prohibía hacer cerveza en verano. Se preparaba en marzo, se guardaba en sótanos y lo que sobraba se servía en otoño.\n\n#cerveza #cervezaartesanal #shorts",
+  "tags_es": [
+    "historia de la cerveza",
+    "cerveza märzen",
+    "cerveza oktoberfest",
+    "historia del oktoberfest",
+    "cerveza alemana",
+    "tipos de cerveza",
+    "lager historia",
+    "baviera cerveza"
+  ],
+  "segments": [
+    {
+      "narration": "The classic Oktoberfest beer is named after the wrong month. It's called Märzen, which simply means March in German.",
+      "narration_es": "La cerveza clásica del Oktoberfest lleva el nombre del mes equivocado. Se llama Märzen, que en alemán significa simplemente marzo.",
+      "visual_queries": [
+        "oktoberfest beer mug",
+        "amber lager glass",
+        "beer glass toast"
+      ]
+    },
+    {
+      "narration": "In fifteen fifty-three, Bavaria made it illegal to brew beer during summer, from late April until late September.",
+      "narration_es": "En mil quinientos cincuenta y tres, en Baviera se prohibió hacer cerveza en verano, desde finales de abril hasta finales de septiembre.",
+      "visual_queries": [
+        "old parchment document",
+        "medieval german town",
+        "old village summer"
+      ]
+    },
+    {
+      "narration": "Hot weather spoiled beer fast, and boiling huge kettles in the heat was a real fire risk.",
+      "narration_es": "Con el calor, la cerveza se echaba a perder rápido, y hervir ollas gigantes en pleno verano era un riesgo de incendio.",
+      "visual_queries": [
+        "brewing kettle boiling",
+        "wood fire flames",
+        "brewery kettle"
+      ]
+    },
+    {
+      "narration": "So brewers made one last big batch in March, brewed a little stronger and well hopped so it would keep for months.",
+      "narration_es": "Así que los cerveceros hacían una última tanda grande en marzo, un poco más fuerte y con bastante lúpulo para que aguantara meses.",
+      "visual_queries": [
+        "adding hops brewing",
+        "hop cones closeup",
+        "beer brewing process"
+      ]
+    },
+    {
+      "narration": "They stored the barrels in cool cellars and caves, sometimes packed with ice cut from frozen lakes.",
+      "narration_es": "Guardaban los barriles en sótanos frescos y cuevas, a veces con hielo cortado de lagos congelados.",
+      "visual_queries": [
+        "beer cellar barrels",
+        "frozen lake ice",
+        "wooden barrels cellar"
+      ]
+    },
+    {
+      "narration": "By late summer, brewers needed those barrels empty for the new season. Whatever was left got poured at autumn festivals.",
+      "narration_es": "Al final del verano, necesitaban vaciar esos barriles para la nueva temporada. Lo que sobraba se servía en las fiestas de otoño.",
+      "visual_queries": [
+        "beer tapped from barrel",
+        "autumn festival crowd",
+        "beer festival"
+      ]
+    },
+    {
+      "narration": "That is how a beer named for March became the taste of October.",
+      "narration_es": "Y así, una cerveza llamada marzo se convirtió en el sabor de octubre.",
+      "visual_queries": [
+        "oktoberfest beer tent",
+        "autumn leaves beer",
+        "beer glasses table"
+      ]
+    }
+  ]
+}
