@@ -1,0 +1,92 @@
+{
+  "topic_id": "java-coding",
+  "title": "The Java Loop That Secretly Takes Billions of Steps",
+  "description": "Calling get(i) inside a loop over a LinkedList makes it walk the list from the start on every pass. A for-each loop or an ArrayList fixes it instantly.\n\n#java #coding #shorts",
+  "tags": [
+    "java performance",
+    "linkedlist vs arraylist",
+    "java linkedlist get",
+    "java for loop slow",
+    "big o notation",
+    "java tips",
+    "coding mistakes",
+    "java iterator"
+  ],
+  "title_es": "El loop de Java que da miles de millones de pasos",
+  "description_es": "Si usas get(i) dentro de un loop sobre un LinkedList, Java recorre la lista desde el principio en cada vuelta. Un for-each o un ArrayList lo arreglan al instante.\n\n#java #programacion #shorts",
+  "tags_es": [
+    "rendimiento java",
+    "linkedlist vs arraylist",
+    "java linkedlist get",
+    "loop lento java",
+    "notacion big o",
+    "consejos java",
+    "errores de programacion",
+    "iterador java"
+  ],
+  "segments": [
+    {
+      "narration": "That innocent for loop over a list might be taking billions of steps.",
+      "narration_es": "Ese for tan inocente que recorre tu lista podría estar dando miles de millones de pasos.",
+      "visual_queries": [
+        "code loop screen",
+        "programmer typing code",
+        "laptop coding"
+      ]
+    },
+    {
+      "narration": "Calling get with an index on an ArrayList is instant. It jumps straight to that slot.",
+      "narration_es": "En un ArrayList, pedir un elemento con get y su índice es instantáneo. Va directo a esa casilla.",
+      "visual_queries": [
+        "numbered lockers row",
+        "mailboxes row",
+        "storage shelves"
+      ]
+    },
+    {
+      "narration": "A LinkedList has no slots. To reach item fifty thousand, it walks node by node from the nearest end.",
+      "narration_es": "Pero un LinkedList no tiene casillas. Para llegar al elemento cincuenta mil, avanza nodo por nodo desde el extremo más cercano.",
+      "visual_queries": [
+        "metal chain links",
+        "long chain closeup",
+        "chain"
+      ]
+    },
+    {
+      "narration": "Put that get call inside a loop, and every pass starts walking from scratch.",
+      "narration_es": "Mete ese get dentro de un loop, y en cada vuelta vuelve a caminar desde cero.",
+      "visual_queries": [
+        "walking long hallway",
+        "person walking corridor",
+        "footsteps walking"
+      ]
+    },
+    {
+      "narration": "With a hundred thousand items, that's roughly two and a half billion hops.",
+      "narration_es": "Con cien mil elementos, eso son como dos mil quinientos millones de saltos.",
+      "visual_queries": [
+        "stopwatch ticking",
+        "clock timelapse",
+        "waiting clock"
+      ]
+    },
+    {
+      "narration": "The fix is tiny. Use a for-each loop, which keeps its place, or switch to an ArrayList.",
+      "narration_es": "La solución es mínima. Usa un for-each, que recuerda dónde va, o cámbiate a un ArrayList.",
+      "visual_queries": [
+        "programmer fixing code",
+        "developer laptop desk",
+        "computer code"
+      ]
+    },
+    {
+      "narration": "Same loop, same result, and billions of steps drop to just a hundred thousand.",
+      "narration_es": "Mismo loop, mismo resultado, y los miles de millones de pasos bajan a solo cien mil.",
+      "visual_queries": [
+        "fast data center",
+        "server room lights",
+        "computer server"
+      ]
+    }
+  ]
+}

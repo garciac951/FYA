@@ -750,6 +750,31 @@
           "publish_at": "2026-12-04T01:00:00+00:00"
         }
       }
+    },
+    {
+      "date": "2026-12-04T22:37:38+00:00",
+      "topic": "java-coding",
+      "title": "The Java Loop That Secretly Takes Billions of Steps",
+      "idea": null,
+      "run": "41",
+      "redo_of": null,
+      "upload_mode": "scheduled",
+      "versions": {
+        "en": {
+          "title": "The Java Loop That Secretly Takes Billions of Steps",
+          "file": "output/20261204-2237-the-java-loop-that-secretly-takes-billions-of-step/short-en.mp4",
+          "youtube_id": "4vEmT19ep2Q",
+          "url": "https://youtube.com/shorts/4vEmT19ep2Q",
+          "publish_at": "2026-12-05T23:00:00+00:00"
+        },
+        "es": {
+          "title": "El loop de Java que da miles de millones de pasos",
+          "file": "output/20261204-2237-the-java-loop-that-secretly-takes-billions-of-step/short-es.mp4",
+          "youtube_id": "7wlbLZgpBoc",
+          "url": "https://youtube.com/shorts/7wlbLZgpBoc",
+          "publish_at": "2026-12-05T01:00:00+00:00"
+        }
+      }
     }
   ]
 }
