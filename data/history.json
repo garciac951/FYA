@@ -775,6 +775,31 @@
           "publish_at": "2026-12-05T01:00:00+00:00"
         }
       }
+    },
+    {
+      "date": "2026-12-05T22:23:28+00:00",
+      "topic": "computer-tips",
+      "title": "Make Your PC Lock Itself When You Walk Away",
+      "idea": null,
+      "run": "42",
+      "redo_of": null,
+      "upload_mode": "scheduled",
+      "versions": {
+        "en": {
+          "title": "Make Your PC Lock Itself When You Walk Away",
+          "file": "output/20261205-2223-make-your-pc-lock-itself-when-you-walk-away/short-en.mp4",
+          "youtube_id": "ZZBfLmBsRTU",
+          "url": "https://youtube.com/shorts/ZZBfLmBsRTU",
+          "publish_at": "2026-12-06T23:00:00+00:00"
+        },
+        "es": {
+          "title": "Tu PC se bloquea sola cuando te alejas",
+          "file": "output/20261205-2223-make-your-pc-lock-itself-when-you-walk-away/short-es.mp4",
+          "youtube_id": "5ROUia9KAy4",
+          "url": "https://youtube.com/shorts/5ROUia9KAy4",
+          "publish_at": "2026-12-06T01:00:00+00:00"
+        }
+      }
     }
   ]
 }

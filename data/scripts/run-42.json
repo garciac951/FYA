@@ -1,0 +1,90 @@
+{
+  "topic_id": "computer-tips",
+  "title": "Make Your PC Lock Itself When You Walk Away",
+  "description": "Windows 11 has a built-in feature called Dynamic Lock that uses your paired phone to lock your PC shortly after you leave. Plus the instant lock shortcuts for Windows and Mac.\n\n#shorts #windows #techtips",
+  "tags": [
+    "windows 11 dynamic lock",
+    "lock pc automatically",
+    "windows security tips",
+    "lock computer shortcut",
+    "mac lock screen shortcut",
+    "bluetooth phone lock pc",
+    "computer privacy tips"
+  ],
+  "title_es": "Tu PC se bloquea sola cuando te alejas",
+  "description_es": "Windows 11 trae una función llamada Bloqueo dinámico que usa tu celular vinculado para bloquear la PC poco después de que te vas. Además, los atajos para bloquear al instante en Windows y Mac.\n\n#shorts #windows #tecnologia",
+  "tags_es": [
+    "bloqueo dinamico windows 11",
+    "bloquear pc automaticamente",
+    "seguridad en windows",
+    "atajo bloquear computadora",
+    "bloquear pantalla mac",
+    "trucos de computadora",
+    "privacidad en la computadora"
+  ],
+  "segments": [
+    {
+      "narration": "Your Windows PC can lock itself when you walk away, using the phone in your pocket.",
+      "narration_es": "Tu PC con Windows puede bloquearse sola cuando te alejas, y la llave es el celular que traes en el bolsillo.",
+      "visual_queries": [
+        "phone in pocket",
+        "person leaving desk",
+        "office desk laptop"
+      ]
+    },
+    {
+      "narration": "The feature is called Dynamic Lock, and it's built right into Windows 11.",
+      "narration_es": "La función se llama Bloqueo dinámico y ya viene incluida en Windows 11.",
+      "visual_queries": [
+        "laptop lock screen",
+        "laptop screen typing",
+        "computer laptop"
+      ]
+    },
+    {
+      "narration": "First, pair your phone with your computer over Bluetooth.",
+      "narration_es": "Primero, vincula tu celular con la computadora por Bluetooth.",
+      "visual_queries": [
+        "smartphone bluetooth pairing",
+        "phone next laptop",
+        "smartphone on desk"
+      ]
+    },
+    {
+      "narration": "Then open Settings, go to Accounts, then Sign-in options, and turn on Dynamic Lock.",
+      "narration_es": "Luego abre Configuración, entra a Cuentas, después a Opciones de inicio de sesión, y activa Bloqueo dinámico.",
+      "visual_queries": [
+        "hand clicking mouse",
+        "computer settings screen",
+        "using laptop"
+      ]
+    },
+    {
+      "narration": "Now, when your phone leaves Bluetooth range, Windows locks the screen about thirty seconds later.",
+      "narration_es": "Así, cuando tu celular sale del alcance del Bluetooth, Windows bloquea la pantalla unos treinta segundos después.",
+      "visual_queries": [
+        "empty office chair",
+        "walking away desk",
+        "empty office"
+      ]
+    },
+    {
+      "narration": "It's a safety net, not a replacement. Press the Windows key plus L to lock instantly. On a Mac, press Control, Command, and Q.",
+      "narration_es": "Es un respaldo, no un reemplazo. Para bloquear al instante, presiona la tecla de Windows más L. En una Mac, es Control, Command y Q.",
+      "visual_queries": [
+        "fingers pressing keyboard",
+        "keyboard keys closeup",
+        "typing on keyboard"
+      ]
+    },
+    {
+      "narration": "Because the most common hack isn't clever at all. It's an unlocked screen and an empty chair.",
+      "narration_es": "Porque el hackeo más común no tiene nada de ingenioso. Es una pantalla desbloqueada y una silla vacía.",
+      "visual_queries": [
+        "unattended laptop office",
+        "empty desk chair",
+        "laptop security"
+      ]
+    }
+  ]
+}
