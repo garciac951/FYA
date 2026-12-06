@@ -800,6 +800,31 @@
           "publish_at": "2026-12-06T01:00:00+00:00"
         }
       }
+    },
+    {
+      "date": "2026-12-06T22:25:21+00:00",
+      "topic": "football",
+      "title": "The $60 Million High School Stadium That Cracked",
+      "idea": null,
+      "run": "43",
+      "redo_of": null,
+      "upload_mode": "scheduled",
+      "versions": {
+        "en": {
+          "title": "The $60 Million High School Stadium That Cracked",
+          "file": "output/20261206-2225-the-60-million-high-school-stadium-that-cracked/short-en.mp4",
+          "youtube_id": "FHAV2iN2Z9c",
+          "url": "https://youtube.com/shorts/FHAV2iN2Z9c",
+          "publish_at": "2026-12-07T23:00:00+00:00"
+        },
+        "es": {
+          "title": "El estadio de prepa de 60 millones que se agrietó",
+          "file": "output/20261206-2225-the-60-million-high-school-stadium-that-cracked/short-es.mp4",
+          "youtube_id": "ReSGnNU3bCQ",
+          "url": "https://youtube.com/shorts/ReSGnNU3bCQ",
+          "publish_at": "2026-12-07T01:00:00+00:00"
+        }
+      }
     }
   ]
 }

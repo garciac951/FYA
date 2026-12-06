@@ -1,0 +1,91 @@
+{
+  "topic_id": "football",
+  "title": "The $60 Million High School Stadium That Cracked",
+  "description": "Allen, Texas opened an eighteen thousand seat high school football stadium in 2012, then had to close it two years later when inspectors found serious cracks in the concrete.\n\n#football #collegefootball #shorts",
+  "tags": [
+    "texas high school football",
+    "allen eagle stadium",
+    "texas football lore",
+    "high school football stadium",
+    "friday night lights",
+    "expensive high school stadium",
+    "allen texas",
+    "football history"
+  ],
+  "title_es": "El estadio de prepa de 60 millones que se agrietó",
+  "description_es": "En Allen, Texas, abrieron un estadio de preparatoria para dieciocho mil personas en 2012, pero dos años después lo cerraron por grietas graves en el concreto.\n\n#futbolamericano #texas #shorts",
+  "tags_es": [
+    "futbol americano texas",
+    "estadio de preparatoria",
+    "allen texas",
+    "futbol americano de preparatoria",
+    "historias de futbol americano",
+    "estadio mas caro",
+    "viernes de futbol"
+  ],
+  "segments": [
+    {
+      "narration": "A Texas high school built a sixty million dollar football stadium, and two years later it had to shut down.",
+      "narration_es": "Una preparatoria de Texas construyó un estadio de futbol americano de sesenta millones de dólares, y a los dos años lo tuvo que cerrar.",
+      "visual_queries": [
+        "high school football stadium",
+        "empty stadium seats",
+        "football stadium aerial"
+      ]
+    },
+    {
+      "narration": "In 2012, the town of Allen, just north of Dallas, opened Eagle Stadium. It seats about eighteen thousand fans, more than some college stadiums.",
+      "narration_es": "En 2012, el pueblo de Allen, al norte de Dallas, estrenó su estadio. Le caben como dieciocho mil aficionados, más que a algunos estadios universitarios.",
+      "visual_queries": [
+        "stadium lights night",
+        "football crowd cheering",
+        "football stadium night"
+      ]
+    },
+    {
+      "narration": "Local voters approved the money in a school bond, because Allen football draws crowds like a small college team.",
+      "narration_es": "Los votantes del distrito aprobaron el dinero, porque el equipo de Allen llena las gradas como si fuera universitario.",
+      "visual_queries": [
+        "ballot box voting",
+        "marching band stadium",
+        "football fans stands"
+      ]
+    },
+    {
+      "narration": "Then, in 2014, inspectors found serious cracks in the concrete around the concourse.",
+      "narration_es": "Pero en 2014, unos inspectores encontraron grietas graves en el concreto de los pasillos del estadio.",
+      "visual_queries": [
+        "cracked concrete closeup",
+        "concrete crack inspection",
+        "damaged concrete wall"
+      ]
+    },
+    {
+      "narration": "The district closed the stadium for the entire season, and the team had to play its home games somewhere else.",
+      "narration_es": "El distrito cerró el estadio toda la temporada, y el equipo tuvo que jugar sus partidos de local en otros lados.",
+      "visual_queries": [
+        "locked stadium gate",
+        "closed fence construction",
+        "empty football field"
+      ]
+    },
+    {
+      "narration": "Crews spent more than a year tearing out and repairing the damaged concrete.",
+      "narration_es": "Los trabajadores tardaron más de un año en quitar y reparar todo el concreto dañado.",
+      "visual_queries": [
+        "construction workers concrete",
+        "concrete repair work",
+        "construction site crew"
+      ]
+    },
+    {
+      "narration": "It finally reopened in 2015. In Texas, even a broken stadium can't cancel Friday night.",
+      "narration_es": "Por fin reabrió en 2015. Porque en Texas, ni un estadio roto le gana al viernes de futbol.",
+      "visual_queries": [
+        "high school football game",
+        "football kickoff night",
+        "american football game"
+      ]
+    }
+  ]
+}
