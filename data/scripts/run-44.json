@@ -1,0 +1,101 @@
+{
+  "topic_id": "phone-tips",
+  "title": "The Hidden Downloads Eating Your Phone Storage",
+  "description": "Podcast, music and video apps can quietly save episodes and offline files you never play. Here's how to find them on iPhone or Android and stop them from piling up.\n\n#shorts #techtips #iphone",
+  "tags": [
+    "free up phone storage",
+    "phone storage full",
+    "podcast downloads storage",
+    "iphone storage tips",
+    "android storage tips",
+    "delete offline downloads",
+    "phone running out of space",
+    "clear storage on phone"
+  ],
+  "title_es": "Las descargas ocultas que llenan tu celular",
+  "description_es": "Las apps de podcasts, música y video pueden guardar episodios y archivos que nunca escuchas. Así los encuentras en iPhone o Android y evitas que se acumulen.\n\n#shorts #trucosdecelular #iphone",
+  "tags_es": [
+    "liberar espacio celular",
+    "almacenamiento lleno",
+    "descargas de podcasts",
+    "trucos iphone",
+    "trucos android",
+    "borrar descargas",
+    "celular sin espacio",
+    "limpiar almacenamiento"
+  ],
+  "segments": [
+    {
+      "narration": "Your phone could be quietly downloading hours of podcasts you will never play.",
+      "narration_es": "Tu celular podría estar descargando horas de podcasts que nunca vas a escuchar.",
+      "visual_queries": [
+        "phone headphones podcast",
+        "person scrolling phone",
+        "smartphone in hand"
+      ]
+    },
+    {
+      "narration": "Many podcast apps automatically save every new episode from every show you follow, and the old ones can pile up.",
+      "narration_es": "Muchas apps de podcasts guardan solitas cada episodio nuevo de cada programa que sigues, y los viejos se van acumulando.",
+      "visual_queries": [
+        "podcast microphone studio",
+        "listening earbuds phone",
+        "headphones smartphone"
+      ]
+    },
+    {
+      "narration": "Music and video apps do the same thing with offline downloads you forgot about.",
+      "narration_es": "Las apps de música y de video hacen lo mismo con descargas que ya ni recuerdas.",
+      "visual_queries": [
+        "watching video phone",
+        "music app phone",
+        "smartphone screen"
+      ]
+    },
+    {
+      "narration": "To check, open Settings. On iPhone, go to General, then iPhone Storage. On Android, search for Storage.",
+      "narration_es": "Para revisarlo, abre Ajustes. En iPhone, entra a General y luego a Almacenamiento. En Android, busca la palabra Almacenamiento.",
+      "visual_queries": [
+        "phone settings menu",
+        "finger tapping phone",
+        "using smartphone"
+      ]
+    },
+    {
+      "narration": "Wait for the list to load, then look for any audio or video app near the top.",
+      "narration_es": "Espera a que cargue la lista y fíjate si hay alguna app de audio o video hasta arriba.",
+      "visual_queries": [
+        "scrolling phone screen",
+        "thumb scrolling phone",
+        "person using phone"
+      ]
+    },
+    {
+      "narration": "Open that app's settings and turn off automatic downloads. If it offers to remove played episodes, switch that on.",
+      "narration_es": "Entra a los ajustes de esa app y apaga las descargas automáticas. Si te deja borrar los episodios ya escuchados, actívalo.",
+      "visual_queries": [
+        "phone toggle switch",
+        "tapping phone screen",
+        "hands holding smartphone"
+      ]
+    },
+    {
+      "narration": "Then delete the downloads you have already finished.",
+      "narration_es": "Después borra las descargas que ya terminaste.",
+      "visual_queries": [
+        "deleting files phone",
+        "finger touching screen",
+        "smartphone closeup"
+      ]
+    },
+    {
+      "narration": "You keep every show you love, without carrying gigabytes of it in your pocket.",
+      "narration_es": "Sigues teniendo todos tus programas favoritos, sin cargar gigas de más en el bolsillo.",
+      "visual_queries": [
+        "phone in pocket",
+        "relaxing with headphones",
+        "smartphone lifestyle"
+      ]
+    }
+  ]
+}
