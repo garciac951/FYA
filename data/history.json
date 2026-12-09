@@ -850,6 +850,31 @@
           "publish_at": "2026-12-09T01:00:00+00:00"
         }
       }
+    },
+    {
+      "date": "2026-12-09T01:21:37+00:00",
+      "topic": "bermuda-grass-texas",
+      "title": "Fertilizing Bermuda in March? You're Feeding Weeds",
+      "idea": null,
+      "run": "45",
+      "redo_of": null,
+      "upload_mode": "scheduled",
+      "versions": {
+        "en": {
+          "title": "Fertilizing Bermuda in March? You're Feeding Weeds",
+          "file": "output/20261209-0121-fertilizing-bermuda-in-march-you-re-feeding-weeds/short-en.mp4",
+          "youtube_id": "e3OLJnee3tQ",
+          "url": "https://youtube.com/shorts/e3OLJnee3tQ",
+          "publish_at": "2026-12-09T23:00:00+00:00"
+        },
+        "es": {
+          "title": "¿Abonas tu bermuda en marzo? Alimentas la maleza",
+          "file": "output/20261209-0121-fertilizing-bermuda-in-march-you-re-feeding-weeds/short-es.mp4",
+          "youtube_id": "2-LGqY7sSSY",
+          "url": "https://youtube.com/shorts/2-LGqY7sSSY",
+          "publish_at": "2026-12-10T01:00:00+00:00"
+        }
+      }
     }
   ]
 }
