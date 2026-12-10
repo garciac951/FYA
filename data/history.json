@@ -875,6 +875,31 @@
           "publish_at": "2026-12-10T01:00:00+00:00"
         }
       }
+    },
+    {
+      "date": "2026-12-10T05:48:42+00:00",
+      "topic": "mechanics",
+      "title": "Premium Gas Won't Help Your Regular Car",
+      "idea": null,
+      "run": "46",
+      "redo_of": null,
+      "upload_mode": "scheduled",
+      "versions": {
+        "en": {
+          "title": "Premium Gas Won't Help Your Regular Car",
+          "file": "output/20261210-0548-premium-gas-won-t-help-your-regular-car/short-en.mp4",
+          "youtube_id": "lzR2xTpC3Ok",
+          "url": "https://youtube.com/shorts/lzR2xTpC3Ok",
+          "publish_at": "2026-12-10T23:00:00+00:00"
+        },
+        "es": {
+          "title": "La gasolina premium no ayuda a tu carro",
+          "file": "output/20261210-0548-premium-gas-won-t-help-your-regular-car/short-es.mp4",
+          "youtube_id": "Eb-kcGxIPGE",
+          "url": "https://youtube.com/shorts/Eb-kcGxIPGE",
+          "publish_at": "2026-12-11T01:00:00+00:00"
+        }
+      }
     }
   ]
 }

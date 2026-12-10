@@ -1,0 +1,92 @@
+{
+  "topic_id": "mechanics",
+  "title": "Premium Gas Won't Help Your Regular Car",
+  "description": "Octane measures resistance to knock, not energy, so premium does nothing for an engine designed for regular. Check your fuel door or manual and save the money.\n\n#mechanic #cartips #shorts",
+  "tags": [
+    "premium vs regular gas",
+    "octane rating explained",
+    "car myths",
+    "does premium gas help",
+    "engine knock",
+    "save money on gas",
+    "car maintenance tips",
+    "mechanic myths"
+  ],
+  "title_es": "La gasolina premium no ayuda a tu carro",
+  "description_es": "El octanaje mide la resistencia al cascabeleo, no la energía, así que la premium no sirve en un motor diseñado para regular. Revisa la tapa del tanque o el manual y ahorra.\n\n#mecanica #consejosautos #shorts",
+  "tags_es": [
+    "gasolina premium o regular",
+    "que es el octanaje",
+    "mitos de autos",
+    "sirve la gasolina premium",
+    "cascabeleo del motor",
+    "ahorrar gasolina",
+    "mantenimiento del carro",
+    "mitos de mecanicos"
+  ],
+  "segments": [
+    {
+      "narration": "If your car asks for regular gas, paying for premium is basically a tip for the gas station.",
+      "narration_es": "Si tu carro pide gasolina regular, pagar por premium es como dejarle propina a la gasolinera.",
+      "visual_queries": [
+        "gas pump nozzle",
+        "fueling car station",
+        "gas station"
+      ]
+    },
+    {
+      "narration": "Mechanics hear this myth all the time. People think premium is stronger, cleaner, or gives more power.",
+      "narration_es": "Los mecánicos escuchan este mito todo el tiempo. La gente cree que la premium es más fuerte, más limpia o le da más potencia.",
+      "visual_queries": [
+        "mechanic talking customer",
+        "mechanic auto shop",
+        "car repair garage"
+      ]
+    },
+    {
+      "narration": "But the octane number doesn't measure energy. It measures how well the fuel resists igniting too early under pressure.",
+      "narration_es": "Pero el octanaje no mide energía. Mide qué tanto aguanta el combustible sin encenderse antes de tiempo bajo presión.",
+      "visual_queries": [
+        "octane numbers pump",
+        "fuel pump buttons",
+        "gas station pump"
+      ]
+    },
+    {
+      "narration": "That early ignition is called knock, and it only matters in high compression or turbocharged engines built for premium.",
+      "narration_es": "Ese encendido adelantado se llama cascabeleo, y solo importa en motores de alta compresión o turbo hechos para premium.",
+      "visual_queries": [
+        "turbocharged engine bay",
+        "sports car engine",
+        "car engine running"
+      ]
+    },
+    {
+      "narration": "Your regular engine was designed around eighty-seven octane, so it simply can't use the extra protection.",
+      "narration_es": "Tu motor normal está diseñado para ochenta y siete octanos, así que esa protección extra simplemente no la aprovecha.",
+      "visual_queries": [
+        "sedan engine hood open",
+        "car engine closeup",
+        "car engine"
+      ]
+    },
+    {
+      "narration": "And every grade of gas is already required to contain detergents that keep your engine clean.",
+      "narration_es": "Y todas las gasolinas, de cualquier grado, ya están obligadas a llevar detergentes que mantienen limpio tu motor.",
+      "visual_queries": [
+        "fuel pouring closeup",
+        "gasoline tank filling",
+        "gas station pump"
+      ]
+    },
+    {
+      "narration": "So check your fuel door or owner's manual. If it says regular, the cheapest pump is the right pump.",
+      "narration_es": "Así que revisa la tapa del tanque o el manual. Si dice regular, la bomba más barata es la correcta.",
+      "visual_queries": [
+        "car fuel door open",
+        "owner manual car",
+        "driving car road"
+      ]
+    }
+  ]
+}
