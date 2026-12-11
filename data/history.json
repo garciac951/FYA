@@ -900,6 +900,31 @@
           "publish_at": "2026-12-11T01:00:00+00:00"
         }
       }
+    },
+    {
+      "date": "2026-12-11T07:41:21+00:00",
+      "topic": "beer",
+      "title": "Every Beer Starts by Tricking a Seed",
+      "idea": null,
+      "run": "47",
+      "redo_of": null,
+      "upload_mode": "scheduled",
+      "versions": {
+        "en": {
+          "title": "Every Beer Starts by Tricking a Seed",
+          "file": "output/20261211-0741-every-beer-starts-by-tricking-a-seed/short-en.mp4",
+          "youtube_id": "mnM_sCh1aXA",
+          "url": "https://youtube.com/shorts/mnM_sCh1aXA",
+          "publish_at": "2026-12-11T23:00:00+00:00"
+        },
+        "es": {
+          "title": "Toda cerveza empieza engañando a una semilla",
+          "file": "output/20261211-0741-every-beer-starts-by-tricking-a-seed/short-es.mp4",
+          "youtube_id": "hJf9txyiDVE",
+          "url": "https://youtube.com/shorts/hJf9txyiDVE",
+          "publish_at": "2026-12-12T01:00:00+00:00"
+        }
+      }
     }
   ]
 }

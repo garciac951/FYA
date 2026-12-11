@@ -1,0 +1,92 @@
+{
+  "topic_id": "beer",
+  "title": "Every Beer Starts by Tricking a Seed",
+  "description": "Before barley can become beer, maltsters get it to sprout and then stop it with heat. That trick unlocks the sugar that yeast turns into alcohol.\n\n#beer #craftbeer #shorts",
+  "tags": [
+    "how beer is made",
+    "what is malt",
+    "malting barley",
+    "brewing process",
+    "beer brewing basics",
+    "how malt is made",
+    "craft beer facts",
+    "homebrewing"
+  ],
+  "title_es": "Toda cerveza empieza engañando a una semilla",
+  "description_es": "Antes de volverse cerveza, la cebada se pone a germinar y luego se detiene con calor. Ese truco libera el azúcar que la levadura convierte en alcohol.\n\n#cerveza #cervezaartesanal #shorts",
+  "tags_es": [
+    "cómo se hace la cerveza",
+    "qué es la malta",
+    "malteado de cebada",
+    "proceso de elaboración de cerveza",
+    "cerveza artesanal",
+    "cómo se hace la malta",
+    "datos de cerveza",
+    "cerveza casera"
+  ],
+  "segments": [
+    {
+      "narration": "Every beer starts by tricking barley into thinking it's time to grow.",
+      "narration_es": "Toda cerveza empieza con un engaño: hacerle creer a la cebada que ya es hora de crecer.",
+      "visual_queries": [
+        "barley grain closeup",
+        "barley field",
+        "grain wheat field"
+      ]
+    },
+    {
+      "narration": "Maltsters soak the grain for about two days, until it starts to sprout.",
+      "narration_es": "Los malteros remojan el grano unos dos días, hasta que empieza a germinar.",
+      "visual_queries": [
+        "sprouting barley grains",
+        "germinating seeds",
+        "seeds in water"
+      ]
+    },
+    {
+      "narration": "Sprouting wakes up enzymes that can turn the seed's starch into sugar.",
+      "narration_es": "Al germinar, se despiertan unas enzimas capaces de convertir el almidón de la semilla en azúcar.",
+      "visual_queries": [
+        "sprouted grain macro",
+        "seed germination timelapse",
+        "grain closeup"
+      ]
+    },
+    {
+      "narration": "When tiny roots appear, a hot kiln dries the grain and stops the growth.",
+      "narration_es": "Cuando salen las primeras raicitas, un horno caliente seca el grano y frena el crecimiento.",
+      "visual_queries": [
+        "malt drying kiln",
+        "roasting grain",
+        "grain drying"
+      ]
+    },
+    {
+      "narration": "Light drying makes pale malt. Roasting it darker, like coffee, makes the malt behind stouts.",
+      "narration_es": "Si se seca suave, sale malta clara. Si se tuesta más, como el café, sale la malta oscura de las stouts.",
+      "visual_queries": [
+        "dark roasted malt",
+        "coffee beans roasting",
+        "dark beer glass"
+      ]
+    },
+    {
+      "narration": "At the brewery, that malt soaks in water around one hundred fifty degrees, and the enzymes finally make sugar.",
+      "narration_es": "En la cervecería, esa malta se remoja en agua a unos sesenta y cinco grados, y las enzimas por fin producen el azúcar.",
+      "visual_queries": [
+        "brewing mash tun",
+        "beer brewing kettle",
+        "brewery tanks"
+      ]
+    },
+    {
+      "narration": "Yeast turns that sugar into alcohol and bubbles. Your beer started as a seed that thought it was spring.",
+      "narration_es": "La levadura convierte ese azúcar en alcohol y burbujas. Tu cerveza empezó como una semilla que creyó que era primavera.",
+      "visual_queries": [
+        "beer fermentation bubbles",
+        "pouring beer glass",
+        "beer glass closeup"
+      ]
+    }
+  ]
+}
