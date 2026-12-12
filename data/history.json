@@ -925,6 +925,31 @@
           "publish_at": "2026-12-12T01:00:00+00:00"
         }
       }
+    },
+    {
+      "date": "2026-12-12T07:45:52+00:00",
+      "topic": "dogs",
+      "title": "When a Dog Can't Throw Up, It's an Emergency",
+      "idea": null,
+      "run": "48",
+      "redo_of": null,
+      "upload_mode": "scheduled",
+      "versions": {
+        "en": {
+          "title": "When a Dog Can't Throw Up, It's an Emergency",
+          "file": "output/20261212-0745-when-a-dog-can-t-throw-up-it-s-an-emergency/short-en.mp4",
+          "youtube_id": "Yp9lqDiqjNw",
+          "url": "https://youtube.com/shorts/Yp9lqDiqjNw",
+          "publish_at": "2026-12-12T23:00:00+00:00"
+        },
+        "es": {
+          "title": "Si tu perro no puede vomitar, es emergencia",
+          "file": "output/20261212-0745-when-a-dog-can-t-throw-up-it-s-an-emergency/short-es.mp4",
+          "youtube_id": "kc2n_UHHHSw",
+          "url": "https://youtube.com/shorts/kc2n_UHHHSw",
+          "publish_at": "2026-12-13T01:00:00+00:00"
+        }
+      }
     }
   ]
 }

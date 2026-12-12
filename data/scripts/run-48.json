@@ -1,0 +1,92 @@
+{
+  "topic_id": "dogs",
+  "title": "When a Dog Can't Throw Up, It's an Emergency",
+  "description": "Dry heaving with nothing coming up can signal bloat, a stomach twist that can turn deadly within hours. Learn the signs and get to an emergency vet fast.\n\n#dogs #doglover #shorts",
+  "tags": [
+    "dog bloat",
+    "dog dry heaving",
+    "gdv in dogs",
+    "dog health warning signs",
+    "dog swollen belly",
+    "deep chested dog breeds",
+    "dog emergency vet",
+    "dog trying to vomit"
+  ],
+  "title_es": "Si tu perro no puede vomitar, es emergencia",
+  "description_es": "Las arcadas sin vómito pueden ser señal de torsión de estómago, una emergencia que puede ser mortal en pocas horas. Conoce las señales y corre al veterinario.\n\n#perros #saludcanina #shorts",
+  "tags_es": [
+    "torsión de estómago perro",
+    "perro con arcadas",
+    "dilatación gástrica perro",
+    "señales de alerta en perros",
+    "perro con panza hinchada",
+    "razas grandes de perro",
+    "veterinario de emergencia",
+    "perro quiere vomitar"
+  ],
+  "segments": [
+    {
+      "narration": "If your dog keeps trying to throw up but nothing comes out, that is not just an upset stomach.",
+      "narration_es": "Si tu perro hace como que va a vomitar, pero no le sale nada, ojo, eso no es una simple indigestión.",
+      "visual_queries": [
+        "dog retching sick",
+        "sick dog lying",
+        "dog close up"
+      ]
+    },
+    {
+      "narration": "It can be a sign of bloat, one of the fastest killers of dogs.",
+      "narration_es": "Puede ser torsión de estómago, una de las emergencias que más rápido matan a un perro.",
+      "visual_queries": [
+        "sick dog vet",
+        "dog lying floor",
+        "sad dog"
+      ]
+    },
+    {
+      "narration": "In bloat, the stomach fills with gas and can twist on itself, cutting off blood flow.",
+      "narration_es": "El estómago se llena de gas y puede girar sobre sí mismo, y eso corta el paso de la sangre.",
+      "visual_queries": [
+        "dog belly closeup",
+        "veterinarian examining dog",
+        "dog at vet"
+      ]
+    },
+    {
+      "narration": "Big, deep-chested breeds face the highest risk. Think Great Danes, German shepherds and standard poodles.",
+      "narration_es": "Las razas grandes y de pecho profundo son las de mayor riesgo, como el gran danés, el pastor alemán y el poodle estándar.",
+      "visual_queries": [
+        "great dane dog",
+        "german shepherd dog",
+        "large dog breed"
+      ]
+    },
+    {
+      "narration": "Watch for a tight, swollen belly and heavy drooling. Many dogs also pace and can't seem to get comfortable.",
+      "narration_es": "Fíjate si tiene la panza dura e hinchada y babea mucho. Muchos también caminan de un lado a otro y no encuentran cómo acomodarse.",
+      "visual_queries": [
+        "dog drooling",
+        "restless dog pacing",
+        "dog indoors"
+      ]
+    },
+    {
+      "narration": "This can turn deadly within hours, so do not wait and see. Call an emergency vet right away.",
+      "narration_es": "Esto puede ser mortal en cuestión de horas, así que no esperes a ver si se le pasa. Llama de inmediato a un veterinario de emergencia.",
+      "visual_queries": [
+        "emergency vet clinic",
+        "veterinarian with dog",
+        "vet clinic"
+      ]
+    },
+    {
+      "narration": "A dog that throws up is often fine. A dog that can't throw up needs help now.",
+      "narration_es": "Un perro que vomita muchas veces está bien. Un perro que no puede vomitar necesita ayuda ya.",
+      "visual_queries": [
+        "owner hugging dog",
+        "dog and owner",
+        "happy dog"
+      ]
+    }
+  ]
+}
