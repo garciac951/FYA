@@ -950,6 +950,31 @@
           "publish_at": "2026-12-13T01:00:00+00:00"
         }
       }
+    },
+    {
+      "date": "2026-12-13T06:00:39+00:00",
+      "topic": "cooking",
+      "title": "The Pantry Powder That Makes Oven Wings Crispy",
+      "idea": null,
+      "run": "49",
+      "redo_of": null,
+      "upload_mode": "scheduled",
+      "versions": {
+        "en": {
+          "title": "The Pantry Powder That Makes Oven Wings Crispy",
+          "file": "output/20261213-0600-the-pantry-powder-that-makes-oven-wings-crispy/short-en.mp4",
+          "youtube_id": "zejRTJaaQVg",
+          "url": "https://youtube.com/shorts/zejRTJaaQVg",
+          "publish_at": "2026-12-13T23:00:00+00:00"
+        },
+        "es": {
+          "title": "El polvo que deja tus alitas crujientes sin freír",
+          "file": "output/20261213-0600-the-pantry-powder-that-makes-oven-wings-crispy/short-es.mp4",
+          "youtube_id": "JZ6nAKOVbAY",
+          "url": "https://youtube.com/shorts/JZ6nAKOVbAY",
+          "publish_at": "2026-12-14T01:00:00+00:00"
+        }
+      }
     }
   ]
 }

@@ -1,0 +1,92 @@
+{
+  "topic_id": "cooking",
+  "title": "The Pantry Powder That Makes Oven Wings Crispy",
+  "description": "A little baking powder raises the pH of chicken skin so it browns and blisters like it was fried. Toss, rest uncovered overnight, then bake or grill.\n\n#cooking #bbq #shorts",
+  "tags": [
+    "crispy chicken wings",
+    "baking powder wings",
+    "oven baked wings",
+    "grilled chicken wings",
+    "crispy chicken skin",
+    "wing recipe",
+    "game day food",
+    "bbq tips"
+  ],
+  "title_es": "El polvo que deja tus alitas crujientes sin freír",
+  "description_es": "Un poco de polvo para hornear sube el pH de la piel del pollo para que se dore y quede crujiente como frita. Mézclalo, déjalas reposar en el refri y luego al horno o al asador.\n\n#cocina #parrilla #shorts",
+  "tags_es": [
+    "alitas crujientes",
+    "alitas al horno",
+    "polvo para hornear alitas",
+    "alitas a la parrilla",
+    "piel de pollo crujiente",
+    "receta de alitas",
+    "tips de cocina",
+    "comida para el partido"
+  ],
+  "segments": [
+    {
+      "narration": "Your wings aren't soggy because of the oven. They're soggy because you skipped one pantry powder.",
+      "narration_es": "Tus alitas no salen aguadas por culpa del horno. Salen así porque te falta un polvito que ya tienes en la alacena.",
+      "visual_queries": [
+        "baked chicken wings",
+        "chicken wings tray",
+        "chicken wings"
+      ]
+    },
+    {
+      "narration": "The secret is baking powder, not baking soda, which leaves a soapy, metallic taste.",
+      "narration_es": "El secreto es el polvo para hornear. Ojo, no bicarbonato, porque ese deja un sabor a jabón y a metal.",
+      "visual_queries": [
+        "baking powder spoon",
+        "baking ingredients kitchen",
+        "kitchen pantry"
+      ]
+    },
+    {
+      "narration": "Pat the wings dry, then toss each pound with one teaspoon of baking powder and a teaspoon of salt.",
+      "narration_es": "Seca bien las alitas y, por cada medio kilo, mézclalas con una cucharadita de polvo para hornear y una de sal.",
+      "visual_queries": [
+        "seasoning raw chicken",
+        "raw chicken wings bowl",
+        "raw chicken"
+      ]
+    },
+    {
+      "narration": "Baking powder raises the pH of the skin, which helps it dry out and brown faster.",
+      "narration_es": "El polvo para hornear sube el pH de la piel, y eso ayuda a que se seque y se dore más rápido.",
+      "visual_queries": [
+        "chicken skin browning",
+        "chicken roasting oven",
+        "oven cooking"
+      ]
+    },
+    {
+      "narration": "It also makes tiny bubbles that leave the skin blistered and crackly, almost like it was fried.",
+      "narration_es": "Además hace burbujitas que dejan la piel ampollada y crujiente, casi como si la hubieras frito.",
+      "visual_queries": [
+        "crispy chicken skin",
+        "crispy chicken wings",
+        "fried chicken"
+      ]
+    },
+    {
+      "narration": "For the best results, set them on a rack uncovered in the fridge overnight so the surface dries even more.",
+      "narration_es": "Para que queden todavía mejor, ponlas en una rejilla, sin tapar, en el refri toda la noche para que la piel se seque más.",
+      "visual_queries": [
+        "chicken on wire rack",
+        "refrigerator food shelf",
+        "refrigerator"
+      ]
+    },
+    {
+      "narration": "Then bake them hot, or grill over indirect heat. You get fryer crunch without a fryer.",
+      "narration_es": "Luego al horno bien caliente, o al asador con fuego indirecto. Tienes crujido de freidora sin usar freidora.",
+      "visual_queries": [
+        "grilling chicken wings",
+        "chicken wings grill",
+        "barbecue grill"
+      ]
+    }
+  ]
+}
