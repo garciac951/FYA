@@ -975,6 +975,31 @@
           "publish_at": "2026-12-14T01:00:00+00:00"
         }
       }
+    },
+    {
+      "date": "2026-12-14T05:45:17+00:00",
+      "topic": "football",
+      "title": "The 222 to 0 Game: College Football's Worst Blowout",
+      "idea": null,
+      "run": "50",
+      "redo_of": null,
+      "upload_mode": "scheduled",
+      "versions": {
+        "en": {
+          "title": "The 222 to 0 Game: College Football's Worst Blowout",
+          "file": "output/20261214-0545-the-222-to-0-game-college-football-s-worst-blowout/short-en.mp4",
+          "youtube_id": "rigs88mYrgg",
+          "url": "https://youtube.com/shorts/rigs88mYrgg",
+          "publish_at": "2026-12-14T23:00:00+00:00"
+        },
+        "es": {
+          "title": "222 a 0: la peor paliza del futbol americano",
+          "file": "output/20261214-0545-the-222-to-0-game-college-football-s-worst-blowout/short-es.mp4",
+          "youtube_id": "gkYIURXwP44",
+          "url": "https://youtube.com/shorts/gkYIURXwP44",
+          "publish_at": "2026-12-15T01:00:00+00:00"
+        }
+      }
     }
   ]
 }
