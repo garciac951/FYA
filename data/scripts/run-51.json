@@ -1,0 +1,83 @@
+{
+  "topic_id": "fly-fishing",
+  "title": "Fluorocarbon Tippet Isn't Invisible. Here's What It Does",
+  "description": "Fluorocarbon is harder for trout to see than nylon, but it isn't invisible. Its real advantage is that it sinks, which helps nymphs and can drown dry flies.\n\n#flyfishing #fishing #shorts",
+  "tags": [
+    "fly fishing",
+    "fluorocarbon tippet",
+    "fluorocarbon vs nylon",
+    "fly fishing gear myths",
+    "tippet for dry flies",
+    "nymph fishing tips",
+    "trout fishing tips",
+    "fly fishing for beginners"
+  ],
+  "title_es": "El fluorocarbono no es invisible: esto hace",
+  "description_es": "El fluorocarbono es más difícil de ver que el nylon, pero no es invisible. Su verdadera ventaja es que se hunde, ideal para ninfas y malo para moscas secas.\n\n#pescaconmosca #pesca #shorts",
+  "tags_es": [
+    "pesca con mosca",
+    "tippet de fluorocarbono",
+    "fluorocarbono vs nylon",
+    "mitos de equipo de pesca",
+    "pesca de truchas",
+    "pesca con ninfas",
+    "moscas secas",
+    "consejos de pesca"
+  ],
+  "segments": [
+    {
+      "narration": "That fluorocarbon tippet you paid double for is not invisible to trout.",
+      "narration_es": "Ese tippet de fluorocarbono que pagaste al doble no es invisible para las truchas.",
+      "visual_queries": [
+        "fishing line spool",
+        "fly fishing tackle",
+        "fly fishing river"
+      ]
+    },
+    {
+      "narration": "Light bends as it passes into water, and how much it bends is called the refractive index. Water sits at about one point three three.",
+      "narration_es": "La luz se dobla al entrar al agua, y cuánto se dobla se llama índice de refracción. El agua anda por uno punto tres tres.",
+      "visual_queries": [
+        "light refraction water",
+        "sunlight underwater",
+        "clear river water"
+      ]
+    },
+    {
+      "narration": "Fluorocarbon is around one point four two, and regular nylon is about one point five three. So fluoro is closer to water and harder to see, but a trout can still spot it.",
+      "narration_es": "El fluorocarbono anda en uno punto cuatro dos, y el nylon normal en uno punto cinco tres. O sea, se parece más al agua y cuesta más verlo, pero una trucha todavía lo puede notar.",
+      "visual_queries": [
+        "trout underwater",
+        "trout swimming river",
+        "river fish underwater"
+      ]
+    },
+    {
+      "narration": "The bigger difference is weight. Fluorocarbon is denser than water, so it sinks, while nylon sinks so slowly it rides near the surface.",
+      "narration_es": "La diferencia más grande es el peso. El fluorocarbono es más denso que el agua y se hunde, mientras que el nylon baja tan despacio que se queda cerca de la superficie.",
+      "visual_queries": [
+        "fishing line water surface",
+        "fly line on water",
+        "fly fishing cast"
+      ]
+    },
+    {
+      "narration": "That makes fluoro great for nymphs that need to get down fast. On a dry fly, it can drag your fly under.",
+      "narration_es": "Por eso el fluorocarbono es buenísimo para ninfas que tienen que bajar rápido. Pero con una mosca seca, te la puede jalar para abajo.",
+      "visual_queries": [
+        "dry fly floating",
+        "fishing fly close up",
+        "fly fishing stream"
+      ]
+    },
+    {
+      "narration": "So match your tippet to the depth, not the hype. Invisible line doesn't exist, but the right line does.",
+      "narration_es": "Así que escoge tu tippet según la profundidad, no según la fama. La línea invisible no existe, pero la línea correcta sí.",
+      "visual_queries": [
+        "angler tying fly",
+        "fly fisherman river",
+        "fly fishing sunset"
+      ]
+    }
+  ]
+}

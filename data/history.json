@@ -1000,6 +1000,31 @@
           "publish_at": "2026-12-15T01:00:00+00:00"
         }
       }
+    },
+    {
+      "date": "2026-12-15T12:05:42+00:00",
+      "topic": "fly-fishing",
+      "title": "Fluorocarbon Tippet Isn't Invisible. Here's What It Does",
+      "idea": null,
+      "run": "51",
+      "redo_of": null,
+      "upload_mode": "scheduled",
+      "versions": {
+        "en": {
+          "title": "Fluorocarbon Tippet Isn't Invisible. Here's What It Does",
+          "file": "output/20261215-1205-fluorocarbon-tippet-isn-t-invisible-here-s-what-it/short-en.mp4",
+          "youtube_id": "lOUmeeZPZA8",
+          "url": "https://youtube.com/shorts/lOUmeeZPZA8",
+          "publish_at": "2026-12-15T23:00:00+00:00"
+        },
+        "es": {
+          "title": "El fluorocarbono no es invisible: esto hace",
+          "file": "output/20261215-1205-fluorocarbon-tippet-isn-t-invisible-here-s-what-it/short-es.mp4",
+          "youtube_id": "4_crN0sqKno",
+          "url": "https://youtube.com/shorts/4_crN0sqKno",
+          "publish_at": "2026-12-16T01:00:00+00:00"
+        }
+      }
     }
   ]
 }
