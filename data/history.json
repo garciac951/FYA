@@ -1025,6 +1025,31 @@
           "publish_at": "2026-12-16T01:00:00+00:00"
         }
       }
+    },
+    {
+      "date": "2026-12-16T07:25:28+00:00",
+      "topic": "dogs",
+      "title": "The Sleeping Breath Count That Can Flag Heart Trouble",
+      "idea": null,
+      "run": "52",
+      "redo_of": null,
+      "upload_mode": "scheduled",
+      "versions": {
+        "en": {
+          "title": "The Sleeping Breath Count That Can Flag Heart Trouble",
+          "file": "output/20261216-0725-the-sleeping-breath-count-that-can-flag-heart-trou/short-en.mp4",
+          "youtube_id": "rY5vwdwvQlM",
+          "url": "https://youtube.com/shorts/rY5vwdwvQlM",
+          "publish_at": "2026-12-16T23:00:00+00:00"
+        },
+        "es": {
+          "title": "El conteo de respiraciones que alerta del corazón",
+          "file": "output/20261216-0725-the-sleeping-breath-count-that-can-flag-heart-trou/short-es.mp4",
+          "youtube_id": "cgbpxrsgigQ",
+          "url": "https://youtube.com/shorts/cgbpxrsgigQ",
+          "publish_at": "2026-12-17T01:00:00+00:00"
+        }
+      }
     }
   ]
 }
