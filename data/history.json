@@ -1050,6 +1050,31 @@
           "publish_at": "2026-12-17T01:00:00+00:00"
         }
       }
+    },
+    {
+      "date": "2026-12-16T22:41:16+00:00",
+      "topic": "computer-tips",
+      "title": "Screenshots Without the Desktop Clutter",
+      "idea": null,
+      "run": "53",
+      "redo_of": null,
+      "upload_mode": "scheduled",
+      "versions": {
+        "en": {
+          "title": "Screenshots Without the Desktop Clutter",
+          "file": "output/20261216-2241-screenshots-without-the-desktop-clutter/short-en.mp4",
+          "youtube_id": "H3ffyNt_XKE",
+          "url": "https://youtube.com/shorts/H3ffyNt_XKE",
+          "publish_at": "2026-12-17T23:00:00+00:00"
+        },
+        "es": {
+          "title": "Capturas de pantalla sin llenar tu escritorio",
+          "file": "output/20261216-2241-screenshots-without-the-desktop-clutter/short-es.mp4",
+          "youtube_id": "oHuTm2uQPRA",
+          "url": "https://youtube.com/shorts/oHuTm2uQPRA",
+          "publish_at": "2026-12-18T01:00:00+00:00"
+        }
+      }
     }
   ]
 }

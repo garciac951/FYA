@@ -1,0 +1,92 @@
+{
+  "topic_id": "computer-tips",
+  "title": "Screenshots Without the Desktop Clutter",
+  "description": "On macOS, adding the Control key sends screenshots straight to your clipboard instead of saving a file. On Windows 11, you can stop the Snipping Tool from auto-saving every capture.\n\n#mac #windows #shorts",
+  "tags": [
+    "screenshot to clipboard mac",
+    "mac screenshot shortcut",
+    "windows 11 snipping tool",
+    "stop saving screenshots",
+    "desktop clutter",
+    "command shift control 4",
+    "windows shift s",
+    "computer tips"
+  ],
+  "title_es": "Capturas de pantalla sin llenar tu escritorio",
+  "description_es": "En macOS, si agregas la tecla Control, la captura se va directo al portapapeles sin guardar archivo. En Windows 11 puedes evitar que la Herramienta Recortes guarde cada captura.\n\n#mac #trucostecnologicos #shorts",
+  "tags_es": [
+    "captura de pantalla mac",
+    "copiar captura al portapapeles",
+    "herramienta recortes windows 11",
+    "atajos de teclado mac",
+    "trucos de computadora",
+    "escritorio desordenado",
+    "windows shift s",
+    "trucos de windows"
+  ],
+  "segments": [
+    {
+      "narration": "Every screenshot you take on a Mac quietly piles up on your desktop, even the ones you only needed for ten seconds.",
+      "narration_es": "Cada captura que tomas en tu Mac se queda amontonada en el escritorio, aunque solo la necesitaras diez segundos.",
+      "visual_queries": [
+        "cluttered computer desktop",
+        "laptop screen files",
+        "mac laptop desk"
+      ]
+    },
+    {
+      "narration": "On macOS, add the Control key to your usual shortcut. Press Command, Shift, Control and four, then drag a box around what you want.",
+      "narration_es": "En macOS, agrégale la tecla Control a tu atajo de siempre. Presiona Comando, Shift, Control y cuatro, y arrastra un cuadro sobre lo que quieres.",
+      "visual_queries": [
+        "fingers pressing keyboard",
+        "laptop keyboard typing",
+        "computer keyboard closeup"
+      ]
+    },
+    {
+      "narration": "Nothing gets saved as a file. The image goes straight to your clipboard, ready to paste into a chat, an email, or a document.",
+      "narration_es": "No se guarda ningún archivo. La imagen se va directo al portapapeles, lista para pegarla en un chat, un correo o un documento.",
+      "visual_queries": [
+        "typing email laptop",
+        "messaging on laptop",
+        "working on laptop"
+      ]
+    },
+    {
+      "narration": "If you want the whole screen, use Command, Shift, Control and three instead.",
+      "narration_es": "Si quieres toda la pantalla, usa Comando, Shift, Control y tres.",
+      "visual_queries": [
+        "mac laptop screen",
+        "laptop screen closeup",
+        "laptop on desk"
+      ]
+    },
+    {
+      "narration": "On Windows 11, Windows key, Shift and S already copies a snip to the clipboard. But the Snipping Tool also saves a copy to your Screenshots folder by default.",
+      "narration_es": "En Windows 11, la tecla Windows, Shift y S ya copia el recorte al portapapeles. Pero la Herramienta Recortes también guarda una copia en tu carpeta de capturas.",
+      "visual_queries": [
+        "windows laptop screen",
+        "pc keyboard typing",
+        "computer screen office"
+      ]
+    },
+    {
+      "narration": "Open the Snipping Tool settings and switch off the option to automatically save screenshots.",
+      "narration_es": "Abre la configuración de la Herramienta Recortes y apaga la opción de guardar capturas automáticamente.",
+      "visual_queries": [
+        "clicking computer mouse",
+        "hand using mouse",
+        "person using computer"
+      ]
+    },
+    {
+      "narration": "Now you paste exactly what you need, and your desktop finally stays clean.",
+      "narration_es": "Así pegas justo lo que necesitas, y tu escritorio por fin se queda limpio.",
+      "visual_queries": [
+        "clean minimalist desk",
+        "tidy workspace laptop",
+        "laptop on desk"
+      ]
+    }
+  ]
+}
