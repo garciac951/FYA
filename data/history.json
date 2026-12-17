@@ -1075,6 +1075,31 @@
           "publish_at": "2026-12-18T01:00:00+00:00"
         }
       }
+    },
+    {
+      "date": "2026-12-17T19:48:46+00:00",
+      "topic": "raising-a-boy",
+      "title": "Why Your Son Opens Up More Side by Side",
+      "idea": null,
+      "run": "54",
+      "redo_of": null,
+      "upload_mode": "scheduled",
+      "versions": {
+        "en": {
+          "title": "Why Your Son Opens Up More Side by Side",
+          "file": "output/20261217-1948-why-your-son-opens-up-more-side-by-side/short-en.mp4",
+          "youtube_id": "qU1XXeRcseo",
+          "url": "https://youtube.com/shorts/qU1XXeRcseo",
+          "publish_at": "2026-12-18T23:00:00+00:00"
+        },
+        "es": {
+          "title": "Por qué tu hijo te cuenta más lado a lado",
+          "file": "output/20261217-1948-why-your-son-opens-up-more-side-by-side/short-es.mp4",
+          "youtube_id": "OsQ4ejbQML4",
+          "url": "https://youtube.com/shorts/OsQ4ejbQML4",
+          "publish_at": "2026-12-19T01:00:00+00:00"
+        }
+      }
     }
   ]
 }
