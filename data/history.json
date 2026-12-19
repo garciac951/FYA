@@ -1125,6 +1125,31 @@
           "publish_at": "2026-12-20T01:00:00+00:00"
         }
       }
+    },
+    {
+      "date": "2026-12-19T19:11:29+00:00",
+      "topic": "phone-tips",
+      "title": "Turn This On Before Your Phone Gets Stolen",
+      "idea": null,
+      "run": "56",
+      "redo_of": null,
+      "upload_mode": "scheduled",
+      "versions": {
+        "en": {
+          "title": "Turn This On Before Your Phone Gets Stolen",
+          "file": "output/20261219-1911-turn-this-on-before-your-phone-gets-stolen/short-en.mp4",
+          "youtube_id": "P4PfzKjiaos",
+          "url": "https://youtube.com/shorts/P4PfzKjiaos",
+          "publish_at": "2026-12-20T23:00:00+00:00"
+        },
+        "es": {
+          "title": "Activa esto antes de que te roben el celular",
+          "file": "output/20261219-1911-turn-this-on-before-your-phone-gets-stolen/short-es.mp4",
+          "youtube_id": "AlAAvEBTMgw",
+          "url": "https://youtube.com/shorts/AlAAvEBTMgw",
+          "publish_at": "2026-12-21T01:00:00+00:00"
+        }
+      }
     }
   ]
 }

@@ -1,0 +1,101 @@
+{
+  "topic_id": "phone-tips",
+  "title": "Turn This On Before Your Phone Gets Stolen",
+  "description": "A thief who knows your passcode can take over your accounts in minutes. One setting on iPhone and one on Android make that much harder.\n\n#iphone #android #shorts",
+  "tags": [
+    "stolen device protection",
+    "theft detection lock",
+    "iphone security settings",
+    "android theft protection",
+    "phone theft tips",
+    "protect stolen phone",
+    "iphone settings to change",
+    "android security tips"
+  ],
+  "title_es": "Activa esto antes de que te roben el celular",
+  "description_es": "Si un ladrón conoce tu código, puede adueñarse de tus cuentas en minutos. Un ajuste en iPhone y otro en Android se lo ponen mucho más difícil.\n\n#iphone #trucosdecelular #shorts",
+  "tags_es": [
+    "protección en caso de robo",
+    "bloqueo por detección de robo",
+    "seguridad iphone",
+    "seguridad android",
+    "robo de celular",
+    "ajustes del celular",
+    "consejos de seguridad celular",
+    "proteger tu teléfono"
+  ],
+  "segments": [
+    {
+      "narration": "If a thief watches you type your passcode, they can lock you out of your own phone in minutes.",
+      "narration_es": "Si un ladrón te ve escribir tu código, puede dejarte fuera de tu propio celular en cuestión de minutos.",
+      "visual_queries": [
+        "typing phone passcode",
+        "unlocking smartphone",
+        "smartphone hands"
+      ]
+    },
+    {
+      "narration": "With that code, they can change your account password and turn off tracking.",
+      "narration_es": "Con ese código, puede cambiar la contraseña de tu cuenta y apagar el rastreo.",
+      "visual_queries": [
+        "thief stealing phone",
+        "phone theft street",
+        "smartphone in hand"
+      ]
+    },
+    {
+      "narration": "On iPhone, open Settings, tap Face ID and Passcode, and turn on Stolen Device Protection.",
+      "narration_es": "En iPhone, abre Ajustes, entra a Face ID y código, y activa la Protección en caso de robo.",
+      "visual_queries": [
+        "phone settings screen",
+        "scrolling smartphone menu",
+        "using smartphone"
+      ]
+    },
+    {
+      "narration": "Now, away from familiar places like home, those big changes need your face or fingerprint, not just the code.",
+      "narration_es": "Así, cuando estás lejos de lugares conocidos como tu casa, esos cambios importantes piden tu cara o tu huella, no solo el código.",
+      "visual_queries": [
+        "face unlock phone",
+        "fingerprint scanner phone",
+        "phone city street"
+      ]
+    },
+    {
+      "narration": "Changing your account password also triggers a one hour delay, so you have time to react.",
+      "narration_es": "Y para cambiar la contraseña de tu cuenta hay que esperar una hora, así que tienes tiempo de reaccionar.",
+      "visual_queries": [
+        "clock ticking closeup",
+        "hourglass sand timer",
+        "wall clock"
+      ]
+    },
+    {
+      "narration": "On Android, open Settings and search for the word theft. Turn on Theft Detection Lock.",
+      "narration_es": "En Android, abre Ajustes y busca la palabra robo. Activa el Bloqueo por detección de robo.",
+      "visual_queries": [
+        "android phone settings",
+        "searching on smartphone",
+        "phone screen closeup"
+      ]
+    },
+    {
+      "narration": "It locks the screen if someone snatches the phone and takes off.",
+      "narration_es": "Bloquea la pantalla si alguien te arrebata el celular y sale corriendo.",
+      "visual_queries": [
+        "phone snatching thief",
+        "man running street",
+        "person running city"
+      ]
+    },
+    {
+      "narration": "Because your passcode alone should never unlock your whole life.",
+      "narration_es": "Porque tu código, por sí solo, nunca debería abrirle la puerta a toda tu vida.",
+      "visual_queries": [
+        "locked smartphone screen",
+        "phone lock screen",
+        "smartphone on table"
+      ]
+    }
+  ]
+}
