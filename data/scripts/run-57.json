@@ -1,0 +1,91 @@
+{
+  "topic_id": "basketball",
+  "title": "Where the 24-Second Shot Clock Really Came From",
+  "description": "The NBA shot clock wasn't a guess. It came from dividing a full game's seconds by the number of shots in a good game, and it changed scoring overnight.\n\n#basketball #nba #shorts",
+  "tags": [
+    "nba shot clock history",
+    "24 second shot clock",
+    "basketball history",
+    "why 24 seconds",
+    "syracuse nationals",
+    "nba rules history",
+    "basketball facts",
+    "1954 nba"
+  ],
+  "title_es": "De dónde salen los 24 segundos de la NBA",
+  "description_es": "El reloj de posesión de la NBA no fue un número al azar. Salió de una división sencilla y cambió los marcadores de un día para otro.\n\n#baloncesto #nba #shorts",
+  "tags_es": [
+    "reloj de posesión nba",
+    "24 segundos nba",
+    "historia del baloncesto",
+    "datos de basquetbol",
+    "reglas de la nba",
+    "historia de la nba",
+    "curiosidades nba"
+  ],
+  "segments": [
+    {
+      "narration": "The NBA's twenty-four second shot clock isn't a random number. It came from a bit of simple division.",
+      "narration_es": "Los veinticuatro segundos del reloj de posesión en la NBA no salieron de la nada. Salieron de una división bien sencilla.",
+      "visual_queries": [
+        "basketball shot clock",
+        "basketball arena scoreboard",
+        "basketball game"
+      ]
+    },
+    {
+      "narration": "In the early nineteen fifties, a team with the lead would just hold the ball and stall. Fans got bored and stopped showing up.",
+      "narration_es": "A principios de los años cincuenta, el equipo que iba ganando se quedaba con el balón y nomás dejaba correr el tiempo. La gente se aburría y dejaba de ir.",
+      "visual_queries": [
+        "dribbling basketball slowly",
+        "empty arena seats",
+        "basketball court"
+      ]
+    },
+    {
+      "narration": "Danny Biasone, owner of the Syracuse Nationals, noticed that a good, fast game had about one hundred twenty shots between both teams.",
+      "narration_es": "Danny Biasone, dueño de los Syracuse Nationals, se dio cuenta de que un buen partido, de esos rápidos, tenía unos ciento veinte tiros entre los dos equipos.",
+      "visual_queries": [
+        "basketball jump shot",
+        "basketball shooting hoop",
+        "basketball game"
+      ]
+    },
+    {
+      "narration": "A game lasts forty-eight minutes, which is two thousand eight hundred eighty seconds.",
+      "narration_es": "Un partido dura cuarenta y ocho minutos. Eso son dos mil ochocientos ochenta segundos.",
+      "visual_queries": [
+        "stopwatch counting seconds",
+        "clock ticking closeup",
+        "timer countdown"
+      ]
+    },
+    {
+      "narration": "Divide that by one hundred twenty shots, and you get exactly twenty-four seconds per shot.",
+      "narration_es": "Divide eso entre ciento veinte tiros, y te da justito veinticuatro segundos por tiro.",
+      "visual_queries": [
+        "calculator math notebook",
+        "writing numbers paper",
+        "notebook pencil"
+      ]
+    },
+    {
+      "narration": "The league adopted it in nineteen fifty-four. That first season, average scoring jumped from about seventy-nine points per team to over ninety-three.",
+      "narration_es": "La liga lo adoptó en mil novecientos cincuenta y cuatro. Esa primera temporada, el promedio subió de unos setenta y nueve puntos por equipo a más de noventa y tres.",
+      "visual_queries": [
+        "basketball dunk fast break",
+        "basketball scoring basket",
+        "basketball crowd cheering"
+      ]
+    },
+    {
+      "narration": "So every time that buzzer sounds, you're hearing one man's arithmetic that saved the game.",
+      "narration_es": "Así que cada vez que suena esa chicharra, estás escuchando la cuenta de un solo hombre que salvó el basquetbol.",
+      "visual_queries": [
+        "basketball buzzer beater",
+        "basketball hoop net swish",
+        "basketball hoop"
+      ]
+    }
+  ]
+}

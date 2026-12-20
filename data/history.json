@@ -1150,6 +1150,31 @@
           "publish_at": "2026-12-21T01:00:00+00:00"
         }
       }
+    },
+    {
+      "date": "2026-12-20T19:24:44+00:00",
+      "topic": "basketball",
+      "title": "Where the 24-Second Shot Clock Really Came From",
+      "idea": null,
+      "run": "57",
+      "redo_of": null,
+      "upload_mode": "scheduled",
+      "versions": {
+        "en": {
+          "title": "Where the 24-Second Shot Clock Really Came From",
+          "file": "output/20261220-1924-where-the-24-second-shot-clock-really-came-from/short-en.mp4",
+          "youtube_id": "-A1T8UakfZ4",
+          "url": "https://youtube.com/shorts/-A1T8UakfZ4",
+          "publish_at": "2026-12-21T23:00:00+00:00"
+        },
+        "es": {
+          "title": "De dónde salen los 24 segundos de la NBA",
+          "file": "output/20261220-1924-where-the-24-second-shot-clock-really-came-from/short-es.mp4",
+          "youtube_id": "dtq9l1M9ZXQ",
+          "url": "https://youtube.com/shorts/dtq9l1M9ZXQ",
+          "publish_at": "2026-12-22T01:00:00+00:00"
+        }
+      }
     }
   ]
 }
