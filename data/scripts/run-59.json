@@ -1,0 +1,92 @@
+{
+  "topic_id": "beer",
+  "title": "Why Frosted Mugs Make Your Beer Worse",
+  "description": "A frosty mug from the freezer feels classic, but it makes beer foam over, water it down, and mute the flavor. Here's the simple bartender trick to use instead.\n\n#beer #craftbeer #shorts",
+  "tags": [
+    "frosted beer mug",
+    "beer glassware myths",
+    "how to serve beer",
+    "beer serving temperature",
+    "chilled beer glass",
+    "craft beer tips",
+    "beer foam",
+    "beer culture"
+  ],
+  "title_es": "Por qué el tarro congelado arruina tu cerveza",
+  "description_es": "El tarro escarchado del congelador se ve muy bien, pero hace que la cerveza espume de más, se agüe y pierda sabor. Te contamos el truco de bar que sí funciona.\n\n#cerveza #cervezaartesanal #shorts",
+  "tags_es": [
+    "tarro congelado",
+    "mitos de la cerveza",
+    "cómo servir cerveza",
+    "temperatura de la cerveza",
+    "vaso para cerveza",
+    "cerveza artesanal",
+    "espuma de cerveza",
+    "cultura cervecera"
+  ],
+  "segments": [
+    {
+      "narration": "That frosty mug straight from the freezer is quietly ruining your beer.",
+      "narration_es": "Ese tarro escarchado que sacas del congelador le está arruinando la cerveza, aunque no lo notes.",
+      "visual_queries": [
+        "frosted beer mug",
+        "frozen glass mug",
+        "beer mug"
+      ]
+    },
+    {
+      "narration": "The thin layer of ice on the glass gives the bubbles thousands of tiny spots to escape, so your pour foams up and goes flat faster.",
+      "narration_es": "La capita de hielo le da al gas miles de puntitos por donde escaparse. Por eso la cerveza espuma de más y se queda sin burbujas más rápido.",
+      "visual_queries": [
+        "beer foam overflowing",
+        "pouring beer glass",
+        "beer bubbles"
+      ]
+    },
+    {
+      "narration": "As that ice melts, it waters the beer down sip by sip.",
+      "narration_es": "Y cuando ese hielo se derrite, te va aguando la cerveza trago tras trago.",
+      "visual_queries": [
+        "melting ice glass",
+        "water droplets glass",
+        "cold beer glass"
+      ]
+    },
+    {
+      "narration": "That ice also soaks up whatever your freezer smells like, from frozen fish to old onions.",
+      "narration_es": "Además, ese hielo absorbe los olores del congelador, desde el pescado hasta la cebolla que lleva semanas ahí.",
+      "visual_queries": [
+        "open freezer food",
+        "frozen food freezer",
+        "freezer"
+      ]
+    },
+    {
+      "narration": "Worse, beer that cold numbs your tongue, so you can barely taste the malt and hops the brewer worked so hard on.",
+      "narration_es": "Y lo peor es que tan fría te adormece la lengua. Casi no sientes la malta ni el lúpulo que el cervecero cuidó tanto.",
+      "visual_queries": [
+        "hops and malt",
+        "brewing ingredients",
+        "craft beer tasting"
+      ]
+    },
+    {
+      "narration": "Most lagers taste best around thirty-eight to forty-five degrees, and darker ales a little warmer.",
+      "narration_es": "La mayoría de las lagers saben mejor entre tres y siete grados, y las cervezas oscuras, un poquito más templadas.",
+      "visual_queries": [
+        "lager beer glass",
+        "dark ale glass",
+        "beer glasses table"
+      ]
+    },
+    {
+      "narration": "So rinse a room-temperature glass with cold water instead. Your beer stays cold, and it actually tastes like beer.",
+      "narration_es": "Mejor enjuaga un vaso a temperatura ambiente con agua fría. Tu cerveza sigue fría, y por fin sabe a cerveza.",
+      "visual_queries": [
+        "rinsing glass water",
+        "bartender pouring beer",
+        "beer glass bar"
+      ]
+    }
+  ]
+}
