@@ -1,0 +1,94 @@
+{
+  "topic_id": "fly-fishing",
+  "title": "Why Gray, Drizzly Days Make Trout Go Crazy",
+  "description": "In spring and fall, tiny blue-winged olive mayflies hatch best on cold, overcast days, and trout feed on them hard. Here's which fly to tie on when the weather turns ugly.\n\n#flyfishing #fishing #shorts",
+  "tags": [
+    "fly fishing",
+    "blue winged olive",
+    "spring fly fishing",
+    "fall fly fishing",
+    "trout flies",
+    "mayfly hatch",
+    "dry fly fishing",
+    "fly selection by season",
+    "trout fishing tips"
+  ],
+  "title_es": "Por qué la trucha enloquece en días grises",
+  "description_es": "En primavera y otoño, la diminuta efímera blue-winged olive eclosiona mejor en días fríos y nublados, y las truchas se dan un festín. Te digo qué mosca amarrar cuando el clima se pone feo.\n\n#pescaconmosca #pesca #shorts",
+  "tags_es": [
+    "pesca con mosca",
+    "blue winged olive",
+    "efímeras",
+    "pesca de trucha",
+    "moscas para trucha",
+    "mosca seca",
+    "pesca en primavera",
+    "pesca en otoño",
+    "consejos de pesca"
+  ],
+  "segments": [
+    {
+      "narration": "The nastiest, drizzliest day of spring might be the best trout day of your whole year.",
+      "narration_es": "Ese día de primavera feo, frío y con llovizna puede ser tu mejor día de pesca de trucha en todo el año.",
+      "visual_queries": [
+        "rain on river",
+        "drizzle river fishing",
+        "cloudy river"
+      ]
+    },
+    {
+      "narration": "The reason is a tiny mayfly called the blue-winged olive.",
+      "narration_es": "La razón es una efímera diminuta que en inglés llaman blue-winged olive.",
+      "visual_queries": [
+        "mayfly close up",
+        "mayfly insect",
+        "insect on leaf"
+      ]
+    },
+    {
+      "narration": "It hatches in early spring and again in fall, and it loves cold, gray weather.",
+      "narration_es": "Eclosiona a principios de primavera y otra vez en otoño, y le encanta el clima frío y nublado.",
+      "visual_queries": [
+        "overcast mountain river",
+        "autumn river",
+        "gray sky river"
+      ]
+    },
+    {
+      "narration": "On damp days their wings dry slowly, so they ride the surface longer, and trout feed on them hard.",
+      "narration_es": "Con la humedad, sus alas tardan en secarse, así que flotan más tiempo en la superficie y las truchas se los comen sin parar.",
+      "visual_queries": [
+        "trout rising surface",
+        "fish rising river",
+        "river surface ripples"
+      ]
+    },
+    {
+      "narration": "These bugs are small, so tie on an olive dry fly in size eighteen or twenty.",
+      "narration_es": "Son bichos chiquitos, así que amarra una mosca seca color olivo en anzuelo del dieciocho o del veinte.",
+      "visual_queries": [
+        "tying dry fly",
+        "fishing fly hook",
+        "fly fishing box"
+      ]
+    },
+    {
+      "narration": "If nothing is rising yet, fish a small olive nymph just under the surface.",
+      "narration_es": "Si todavía no ves truchas subiendo, pesca una ninfa olivo pequeña justo debajo de la superficie.",
+      "visual_queries": [
+        "fly fishing nymph",
+        "fly fishing cast",
+        "fly fishing river"
+      ]
+    },
+    {
+      "narration": "So when the forecast says cold drizzle, don't stay home. That's the hatch calling you.",
+      "narration_es": "Así que cuando el pronóstico diga llovizna fría, no te quedes en casa. Es la eclosión llamándote.",
+      "visual_queries": [
+        "fly fisherman rain",
+        "fly fishing river",
+        "fishing in rain"
+      ]
+    }
+  ]
+}

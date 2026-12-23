@@ -1225,6 +1225,31 @@
           "publish_at": "2026-12-24T01:00:00+00:00"
         }
       }
+    },
+    {
+      "date": "2026-12-23T20:47:00+00:00",
+      "topic": "fly-fishing",
+      "title": "Why Gray, Drizzly Days Make Trout Go Crazy",
+      "idea": null,
+      "run": "60",
+      "redo_of": null,
+      "upload_mode": "scheduled",
+      "versions": {
+        "en": {
+          "title": "Why Gray, Drizzly Days Make Trout Go Crazy",
+          "file": "output/20261223-2046-why-gray-drizzly-days-make-trout-go-crazy/short-en.mp4",
+          "youtube_id": "axywQ9wmNOI",
+          "url": "https://youtube.com/shorts/axywQ9wmNOI",
+          "publish_at": "2026-12-24T23:00:00+00:00"
+        },
+        "es": {
+          "title": "Por qué la trucha enloquece en días grises",
+          "file": "output/20261223-2046-why-gray-drizzly-days-make-trout-go-crazy/short-es.mp4",
+          "youtube_id": "Z5AfKXR-Vmg",
+          "url": "https://youtube.com/shorts/Z5AfKXR-Vmg",
+          "publish_at": "2026-12-25T01:00:00+00:00"
+        }
+      }
     }
   ]
 }
