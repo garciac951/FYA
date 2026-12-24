@@ -1,0 +1,92 @@
+{
+  "topic_id": "java-coding",
+  "title": "Stop Returning Null From Your Java Methods",
+  "description": "If a Java method returns a list, returning null forces every caller to add a null check. Return an empty list instead and the bug disappears for good.\n\n#java #coding #shorts",
+  "tags": [
+    "java clean code",
+    "java null",
+    "empty list java",
+    "nullpointerexception",
+    "java best practices",
+    "clean code tips",
+    "java programming tips",
+    "effective java"
+  ],
+  "title_es": "Deja de devolver null en tus métodos Java",
+  "description_es": "Si tu método en Java devuelve una lista, devolver null obliga a cada llamada a revisar si es null. Devuelve una lista vacía y ese error desaparece.\n\n#java #programacion #shorts",
+  "tags_es": [
+    "java código limpio",
+    "java null",
+    "lista vacía java",
+    "nullpointerexception",
+    "buenas prácticas java",
+    "consejos de programación",
+    "aprender java",
+    "programación java"
+  ],
+  "segments": [
+    {
+      "narration": "If your Java method returns null instead of a list, you're quietly making every caller's code worse.",
+      "narration_es": "Si tu método en Java devuelve null en vez de una lista, le estás complicando la vida a todo el código que lo usa.",
+      "visual_queries": [
+        "java code screen",
+        "code editor laptop",
+        "programmer typing laptop"
+      ]
+    },
+    {
+      "narration": "Each one now needs a null check. And the one person who forgets gets a NullPointerException in production.",
+      "narration_es": "Cada llamada tiene que revisar si es null. Y al que se le olvide, le truena una NullPointerException en producción.",
+      "visual_queries": [
+        "error message screen",
+        "frustrated programmer computer",
+        "computer screen code"
+      ]
+    },
+    {
+      "narration": "The fix is simple. Return an empty list instead, using List dot of with nothing inside, or Collections dot empty list.",
+      "narration_es": "La solución es sencilla. Devuelve una lista vacía, con List punto of sin nada adentro, o con Collections punto empty list.",
+      "visual_queries": [
+        "writing code closeup",
+        "hands typing keyboard",
+        "coding monitor dark"
+      ]
+    },
+    {
+      "narration": "Now a for each loop over it just runs zero times. Asking for its size gives you zero. Nothing crashes.",
+      "narration_es": "Así, un ciclo for each simplemente no se ejecuta. Si pides el tamaño, te da cero. Nada truena.",
+      "visual_queries": [
+        "scrolling code screen",
+        "software developer working",
+        "computer code"
+      ]
+    },
+    {
+      "narration": "You're not wasting memory either. Collections dot empty list hands back the same shared object every time, so nothing new gets created.",
+      "narration_es": "Y tampoco gastas memoria. Collections punto empty list te regresa siempre el mismo objeto compartido, así que no se crea nada nuevo.",
+      "visual_queries": [
+        "computer memory chip",
+        "server room",
+        "circuit board closeup"
+      ]
+    },
+    {
+      "narration": "Experienced Java developers have followed this rule for years, and it works the same way for arrays and maps.",
+      "narration_es": "Los programadores de Java con experiencia siguen esta regla desde hace años, y aplica igual para arreglos y mapas.",
+      "visual_queries": [
+        "developers team office",
+        "programmers working together",
+        "office computers"
+      ]
+    },
+    {
+      "narration": "So next time you reach for null, stop. Empty beats null, every single time.",
+      "narration_es": "Así que la próxima vez que vayas a escribir null, detente. Vacío le gana a null, siempre.",
+      "visual_queries": [
+        "closing laptop desk",
+        "laptop on desk",
+        "modern workspace"
+      ]
+    }
+  ]
+}

@@ -1250,6 +1250,31 @@
           "publish_at": "2026-12-25T01:00:00+00:00"
         }
       }
+    },
+    {
+      "date": "2026-12-24T20:43:39+00:00",
+      "topic": "java-coding",
+      "title": "Stop Returning Null From Your Java Methods",
+      "idea": null,
+      "run": "61",
+      "redo_of": null,
+      "upload_mode": "scheduled",
+      "versions": {
+        "en": {
+          "title": "Stop Returning Null From Your Java Methods",
+          "file": "output/20261224-2043-stop-returning-null-from-your-java-methods/short-en.mp4",
+          "youtube_id": "OL2YPGFePtc",
+          "url": "https://youtube.com/shorts/OL2YPGFePtc",
+          "publish_at": "2026-12-25T23:00:00+00:00"
+        },
+        "es": {
+          "title": "Deja de devolver null en tus métodos Java",
+          "file": "output/20261224-2043-stop-returning-null-from-your-java-methods/short-es.mp4",
+          "youtube_id": "8tZCML4NBUA",
+          "url": "https://youtube.com/shorts/8tZCML4NBUA",
+          "publish_at": "2026-12-26T01:00:00+00:00"
+        }
+      }
     }
   ]
 }
