@@ -1275,6 +1275,31 @@
           "publish_at": "2026-12-26T01:00:00+00:00"
         }
       }
+    },
+    {
+      "date": "2026-12-25T20:39:15+00:00",
+      "topic": "cooking",
+      "title": "Why Your Brisket Stops Cooking for Hours",
+      "idea": null,
+      "run": "62",
+      "redo_of": null,
+      "upload_mode": "scheduled",
+      "versions": {
+        "en": {
+          "title": "Why Your Brisket Stops Cooking for Hours",
+          "file": "output/20261225-2039-why-your-brisket-stops-cooking-for-hours/short-en.mp4",
+          "youtube_id": "PB6w7G2EUEA",
+          "url": "https://youtube.com/shorts/PB6w7G2EUEA",
+          "publish_at": "2026-12-26T23:00:00+00:00"
+        },
+        "es": {
+          "title": "Por qué tu brisket deja de subir de temperatura",
+          "file": "output/20261225-2039-why-your-brisket-stops-cooking-for-hours/short-es.mp4",
+          "youtube_id": "010BQrAfSzk",
+          "url": "https://youtube.com/shorts/010BQrAfSzk",
+          "publish_at": "2026-12-27T01:00:00+00:00"
+        }
+      }
     }
   ]
 }

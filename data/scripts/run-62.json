@@ -1,0 +1,92 @@
+{
+  "topic_id": "cooking",
+  "title": "Why Your Brisket Stops Cooking for Hours",
+  "description": "That long temperature plateau is called the stall, and it's caused by evaporation cooling the meat. Here's why it happens and how wrapping in foil or butcher paper pushes through it.\n\n#cooking #bbq #shorts",
+  "tags": [
+    "brisket stall",
+    "smoking brisket",
+    "texas crutch",
+    "butcher paper brisket",
+    "bbq tips",
+    "how to smoke brisket",
+    "brisket temperature",
+    "smoker tips"
+  ],
+  "title_es": "Por qué tu brisket deja de subir de temperatura",
+  "description_es": "Ese estancamiento de temperatura se llama el stall y lo causa la evaporación que enfría la carne. Te explico por qué pasa y cómo superarlo envolviendo en aluminio o papel de carnicero.\n\n#cocina #parrillada #shorts",
+  "tags_es": [
+    "brisket ahumado",
+    "stall del brisket",
+    "cómo ahumar brisket",
+    "papel de carnicero",
+    "consejos de bbq",
+    "temperatura del brisket",
+    "ahumador",
+    "carne ahumada"
+  ],
+  "segments": [
+    {
+      "narration": "Your brisket is stuck at one hundred sixty degrees, and it has been for three hours. Nothing is wrong.",
+      "narration_es": "Tu brisket lleva tres horas atorado en ciento sesenta grados Fahrenheit. Tranquilo, no pasa nada malo.",
+      "visual_queries": [
+        "meat thermometer brisket",
+        "smoker thermometer",
+        "brisket smoker"
+      ]
+    },
+    {
+      "narration": "This is called the stall, and it's basically your brisket sweating.",
+      "narration_es": "A esto se le llama el stall, y en pocas palabras, tu brisket está sudando.",
+      "visual_queries": [
+        "brisket on smoker",
+        "smoked brisket closeup",
+        "bbq smoker meat"
+      ]
+    },
+    {
+      "narration": "Moisture rises to the surface and evaporates, and that evaporation cools the meat as fast as the smoker heats it.",
+      "narration_es": "La humedad sube a la superficie y se evapora, y esa evaporación enfría la carne igual de rápido que el ahumador la calienta.",
+      "visual_queries": [
+        "steam rising meat",
+        "smoke rising grill",
+        "smoker smoke"
+      ]
+    },
+    {
+      "narration": "Don't crank the heat. Either wait it out, or wrap it.",
+      "narration_es": "No le subas al fuego. O te esperas, o lo envuelves.",
+      "visual_queries": [
+        "smoker firebox wood",
+        "adding wood smoker",
+        "bbq smoker fire"
+      ]
+    },
+    {
+      "narration": "Wrapping traps that moisture, so the cooling stops and the temperature starts climbing again.",
+      "narration_es": "Al envolverlo, atrapas esa humedad, se acaba el enfriamiento y la temperatura vuelve a subir.",
+      "visual_queries": [
+        "wrapping brisket paper",
+        "wrapping meat paper",
+        "brisket bbq"
+      ]
+    },
+    {
+      "narration": "Foil is fastest, but it steams the bark soft. Pink butcher paper lets some steam escape, so the crust stays firm.",
+      "narration_es": "El papel aluminio es lo más rápido, pero te ablanda la costra. El papel de carnicero deja escapar algo de vapor, así que la costra se mantiene firme.",
+      "visual_queries": [
+        "brisket aluminum foil",
+        "brisket bark closeup",
+        "smoked meat crust"
+      ]
+    },
+    {
+      "narration": "Then cook until a probe slides in like butter, usually around two hundred three degrees. Remember, it's just sweat.",
+      "narration_es": "Luego cocínalo hasta que el termómetro entre como en mantequilla, casi siempre cerca de doscientos tres grados. Acuérdate, solo está sudando.",
+      "visual_queries": [
+        "slicing smoked brisket",
+        "brisket slices",
+        "sliced bbq meat"
+      ]
+    }
+  ]
+}
